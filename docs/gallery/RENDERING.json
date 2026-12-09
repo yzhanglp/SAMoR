@@ -1,0 +1,246 @@
+[
+  {
+    "id": "rest_ybot_walk",
+    "frames": 48,
+    "fps": 30.0,
+    "gif_seconds": 1.6,
+    "sha256": {
+      "mp4": "d7a6b6f0228d9f36e27992783fa33699d01fbc7a126795d6714809e3a325cdea",
+      "gif": "aecc50599efd35a433db8e05cc6b0d8ef019a62d709bbaa13ad5b6dd91dd3317",
+      "png": "784eb9381d33ecf400ffbba34b8b78fdc17de05de06fdcde23c654dc83600c3d"
+    },
+    "source_frames": 60,
+    "display_frame_range": [
+      0,
+      48
+    ],
+    "frame_range_convention": "zero-based, end exclusive",
+    "positions_unchanged": true,
+    "renderer": "Blender 4.0 Cycles",
+    "panels": [
+      "SKELETON",
+      "MESH"
+    ],
+    "materials": "original asset materials and UVs",
+    "texture_images": [],
+    "full_video": {
+      "id": "rest_ybot_walk_full",
+      "frames": 60,
+      "fps": 30.0,
+      "gif_seconds": null,
+      "sha256": {
+        "mp4": "d7974f0611eeadaf13db363b47a1250a602cba868d9e69e5ca84ad9986a10669"
+      }
+    }
+  },
+  {
+    "id": "rest_ybot_arm",
+    "frames": 60,
+    "fps": 30.0,
+    "gif_seconds": 2.0,
+    "sha256": {
+      "mp4": "a02ad6b5fe01743998f1c14d0ad1312434b151f4a9483056722ce3ded7b80357",
+      "gif": "06518146f6d149911bdda377223dd6f05c3d46095d40de68315bbca6f322b754",
+      "png": "a3d5ce2adf4564136ccf1b9afd5a75dd4a823597874153ef0d0efcbb5dc88586"
+    },
+    "source_frames": 60,
+    "display_frame_range": [
+      0,
+      60
+    ],
+    "frame_range_convention": "zero-based, end exclusive",
+    "positions_unchanged": true,
+    "renderer": "Blender 4.0 Cycles",
+    "panels": [
+      "SKELETON",
+      "MESH"
+    ],
+    "materials": "original asset materials and UVs",
+    "texture_images": []
+  },
+  {
+    "id": "rest_horse_walk",
+    "frames": 60,
+    "fps": 30.0,
+    "gif_seconds": 2.0,
+    "sha256": {
+      "mp4": "1828b64248bffedf28379b13d78ee631474e3e71e9622d3190bc7bd26dd643f2",
+      "gif": "eaac3cdae65a0ffd8d160ddea376c85aec44bc3eaa1bae217a5809528d41837f",
+      "png": "4905864d884c9c0f57c8de969dea9a086def0c2c642551fae6f8b7bb9cf3bec8"
+    },
+    "source_frames": 60,
+    "display_frame_range": [
+      0,
+      60
+    ],
+    "frame_range_convention": "zero-based, end exclusive",
+    "positions_unchanged": true,
+    "renderer": "Blender 4.0 Cycles",
+    "panels": [
+      "SKELETON",
+      "MESH"
+    ],
+    "materials": "original asset materials and UVs",
+    "texture_images": [
+      {
+        "name": "texmap0",
+        "size": [
+          1024,
+          1024
+        ],
+        "packed": true
+      },
+      {
+        "name": "texmap1",
+        "size": [
+          1024,
+          1024
+        ],
+        "packed": true
+      },
+      {
+        "name": "texmap2",
+        "size": [
+          1024,
+          1024
+        ],
+        "packed": true
+      },
+      {
+        "name": "texmap3",
+        "size": [
+          1024,
+          1024
+        ],
+        "packed": true
+      },
+      {
+        "name": "texmap4",
+        "size": [
+          1024,
+          1024
+        ],
+        "packed": true
+      }
+    ]
+  },
+  {
+    "id": "ff_dog2_walk_s0",
+    "frames": 48,
+    "fps": 30.0,
+    "gif_seconds": 1.6,
+    "sha256": {
+      "mp4": "19b5680961624e4d67cc4107e13dd9dc4192ac457e0a1af6f4f3dc609ff61a20",
+      "gif": "8338a26beaf3e0139b21a936c004aefc99b5b9d6bb296cfc6d1ca40987bc54d0",
+      "png": "8b98d3204deb73ccf9dbe1822f9b595efbcf3ed84ab425fd3eaed770d7a1499a"
+    },
+    "source_frames": 64,
+    "display_frame_range": [
+      0,
+      48
+    ],
+    "frame_range_convention": "zero-based, end exclusive",
+    "positions_unchanged": true,
+    "renderer": "Blender 4.0 Cycles",
+    "panels": [
+      "SKELETON",
+      "MESH"
+    ],
+    "materials": "original asset materials and UVs",
+    "texture_images": [
+      {
+        "name": "texmap0",
+        "size": [
+          1024,
+          1024
+        ],
+        "packed": true
+      },
+      {
+        "name": "texmap1",
+        "size": [
+          512,
+          512
+        ],
+        "packed": true
+      }
+    ],
+    "full_video": {
+      "id": "ff_dog2_walk_s0_full",
+      "frames": 64,
+      "fps": 30.0,
+      "gif_seconds": null,
+      "sha256": {
+        "mp4": "5d9f8a96660bb5ffd9ab3019923579a6e76950836a8f333cc6cb13177b2561f0"
+      }
+    }
+  },
+  {
+    "id": "qual_run_human_to_chicken",
+    "frames": 64,
+    "fps": 20.0,
+    "gif_seconds": 3.2,
+    "sha256": {
+      "gif": "b89e70fdffc0094b9ac4e1c7a900713336e846fe030b32022c15cc7c9eccccd8",
+      "mp4": "739742b89a081078e8df0ef02eb6933b5150490131584e8601174bb9295152ef",
+      "png": "b50da60545b0595b9fabda98ce97994efd9fbf2f63e25f6441ff3a06bbe38080"
+    },
+    "positions_unchanged": true,
+    "renderer": "Blender 4.0 Cycles",
+    "panels": [
+      "SOURCE MOTION",
+      "TRANSFERRED MOTION"
+    ]
+  },
+  {
+    "id": "qual_dance_human_to_humanoid",
+    "frames": 64,
+    "fps": 20.0,
+    "gif_seconds": 3.2,
+    "sha256": {
+      "gif": "9655073e289ed83ced7bd0a865439bfb5659ae28697b6ce82b6e35ab40d32375",
+      "mp4": "df430130ab6a22efbfc8fd52c3a896bb79616d22ca2cb4c20115b6c6f3e709d1",
+      "png": "90d31219e67240b0f4734a84af27c2db92d3cc8eb8b13625d7f97da1bbde1d1f"
+    },
+    "positions_unchanged": true,
+    "renderer": "Blender 4.0 Cycles",
+    "panels": [
+      "SOURCE MOTION",
+      "TRANSFERRED MOTION"
+    ]
+  },
+  {
+    "id": "qual_tailwhip_crocodile_to_lion",
+    "frames": 64,
+    "fps": 30.0,
+    "gif_seconds": 2.14,
+    "sha256": {
+      "gif": "755a4594833ce7eaeb4b83080f2bf570511f9c6df4de7bb95ea062515cbe7207",
+      "mp4": "4e3c8e3d16e54ba8bbf4b2fc886fbabdfa6a1c87e97bf77fce4e0b7849d4d13e",
+      "png": "18ac249de0edc96fc04b8067b020a307a91c4a2fb6111012900ed5e06fc618f2"
+    },
+    "positions_unchanged": true,
+    "renderer": "Blender 4.0 Cycles",
+    "panels": [
+      "SOURCE MOTION",
+      "TRANSFERRED MOTION"
+    ]
+  },
+  {
+    "id": "qual_wingflap_eagle_to_human",
+    "frames": 64,
+    "fps": 30.0,
+    "gif_seconds": 2.14,
+    "sha256": {
+      "gif": "5f705ff47784a3e19dce6e4a07fe6b4d4371c13a67b5150faeb639b64741688a",
+      "mp4": "96f66db15919bb912f61ba27b8a31804fb2a3388fafe6c965db61b9ef489fe9e",
+      "png": "4fb58a01917c0bea8508d8f653e2ff0d9126d1b3ad89157a67f23439c185533e"
+    },
+    "positions_unchanged": true,
+    "renderer": "Blender 4.0 Cycles",
+    "panels": [
+      "SOURCE MOTION",
+      "TRANSFERRED MOTION"
+    ]
+  }
+]

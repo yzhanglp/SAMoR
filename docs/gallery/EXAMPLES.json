@@ -1,0 +1,530 @@
+{
+  "format": "samor_example_manifest_v1",
+  "package": "0.1.0.dev20261208+r40",
+  "examples": [
+    {
+      "id": "rest_ybot_walk",
+      "kind": "generation",
+      "generator": "rest",
+      "config": "rest_new",
+      "maskT_option": "s42",
+      "who": "human",
+      "rig": "Mixamo Y-Bot (humanoid, rig seen in training)",
+      "condition": "the rig's rest (bind) pose",
+      "text": "An object walks forward.",
+      "frames": 60,
+      "fps": 30,
+      "seed": 0,
+      "seen": "rig seen in training (Mixamo clips of UniML3D); prompt type common in training",
+      "checkpoints": {
+        "tokenizer": {
+          "file": "samor_rest_s1_tokenizer.pth",
+          "sha256": "a5ba7a9fcee3c1fd8ff63db01527cd6ebd90e458a3cf55493ea1b24e8890fc84"
+        },
+        "maskT": {
+          "file": "samor_rest_maskT_NEW_s42_step25000.pth",
+          "sha256": "44066002b6765a687650f7a6c25488746e314fbe54624dc2f5511f5387c8d92c"
+        },
+        "resT": {
+          "file": "samor_rest_resT_B1_step8000.pth",
+          "sha256": "f09e84a835b7bd4e5382918b2f89e58170a5d639ead51037153eae7b3f2c7c83"
+        }
+      },
+      "facts": {
+        "root_travel": 1.64,
+        "root_height_range": [
+          0.78,
+          0.97
+        ]
+      },
+      "media": {
+        "mp4": "media/rest_ybot_walk.mp4",
+        "gif": "media/rest_ybot_walk.gif",
+        "png": "media/rest_ybot_walk.png",
+        "json": "media/rest_ybot_walk.json",
+        "full_mp4": "media/rest_ybot_walk_full.mp4"
+      },
+      "command": "samor generate --config rest --motion <Y-Bot motion>.npz --proc <Y-Bot proc>.npz --text \"An object walks forward.\" --seconds 2 --seeds 0 --out rest_ybot_walk.npz",
+      "command_verified": "re-run with the installed package: arrays identical to this result",
+      "input_dependency": "the rig's UniML3D-converted motion + processed-rig files (third-party asset; not distributed)",
+      "presentation": {
+        "frames": 48,
+        "fps": 30.0,
+        "gif_seconds": 1.6,
+        "source_frames": 60,
+        "display_frame_range": [
+          0,
+          48
+        ],
+        "frame_range_convention": "zero-based, end exclusive",
+        "positions_unchanged": true,
+        "renderer": "Blender 4.0 Cycles",
+        "panels": [
+          "SKELETON",
+          "MESH"
+        ],
+        "materials": "original asset materials and UVs",
+        "texture_images": []
+      },
+      "media_sha256": {
+        "mp4": "d7a6b6f0228d9f36e27992783fa33699d01fbc7a126795d6714809e3a325cdea",
+        "gif": "aecc50599efd35a433db8e05cc6b0d8ef019a62d709bbaa13ad5b6dd91dd3317",
+        "png": "784eb9381d33ecf400ffbba34b8b78fdc17de05de06fdcde23c654dc83600c3d",
+        "json": "119392ce92d1e162f51bc5b2d315ca9e10b7eb5e0bbce7f7827871d4b05bc90e",
+        "full_mp4": "d7974f0611eeadaf13db363b47a1250a602cba868d9e69e5ca84ad9986a10669"
+      }
+    },
+    {
+      "id": "rest_ybot_arm",
+      "kind": "generation",
+      "generator": "rest",
+      "config": "rest_new",
+      "maskT_option": "s42",
+      "who": "human",
+      "rig": "Mixamo Y-Bot (humanoid, rig seen in training)",
+      "condition": "the rig's rest (bind) pose",
+      "text": "An object raises its right arm and then lowers it.",
+      "frames": 60,
+      "fps": 30,
+      "seed": 0,
+      "seen": "rig seen in training",
+      "checkpoints": {
+        "tokenizer": {
+          "file": "samor_rest_s1_tokenizer.pth",
+          "sha256": "a5ba7a9fcee3c1fd8ff63db01527cd6ebd90e458a3cf55493ea1b24e8890fc84"
+        },
+        "maskT": {
+          "file": "samor_rest_maskT_NEW_s42_step25000.pth",
+          "sha256": "44066002b6765a687650f7a6c25488746e314fbe54624dc2f5511f5387c8d92c"
+        },
+        "resT": {
+          "file": "samor_rest_resT_B1_step8000.pth",
+          "sha256": "f09e84a835b7bd4e5382918b2f89e58170a5d639ead51037153eae7b3f2c7c83"
+        }
+      },
+      "facts": {
+        "root_travel": 0.2,
+        "root_height_range": [
+          0.82,
+          0.89
+        ]
+      },
+      "media": {
+        "mp4": "media/rest_ybot_arm.mp4",
+        "gif": "media/rest_ybot_arm.gif",
+        "png": "media/rest_ybot_arm.png",
+        "json": "media/rest_ybot_arm.json"
+      },
+      "command": "samor generate --config rest --motion <Y-Bot motion>.npz --proc <Y-Bot proc>.npz --text \"An object raises its right arm and then lowers it.\" --seconds 2 --seeds 0 --out rest_ybot_arm.npz",
+      "command_verified": "re-run with the installed package: arrays identical to this result",
+      "input_dependency": "the rig's UniML3D-converted motion + processed-rig files (third-party asset; not distributed)",
+      "presentation": {
+        "frames": 60,
+        "fps": 30.0,
+        "gif_seconds": 2.0,
+        "source_frames": 60,
+        "display_frame_range": [
+          0,
+          60
+        ],
+        "frame_range_convention": "zero-based, end exclusive",
+        "positions_unchanged": true,
+        "renderer": "Blender 4.0 Cycles",
+        "panels": [
+          "SKELETON",
+          "MESH"
+        ],
+        "materials": "original asset materials and UVs",
+        "texture_images": []
+      },
+      "media_sha256": {
+        "mp4": "a02ad6b5fe01743998f1c14d0ad1312434b151f4a9483056722ce3ded7b80357",
+        "gif": "06518146f6d149911bdda377223dd6f05c3d46095d40de68315bbca6f322b754",
+        "png": "a3d5ce2adf4564136ccf1b9afd5a75dd4a823597874153ef0d0efcbb5dc88586",
+        "json": "6f9e7de566ef68e41b89e2a485997dae578bae28e0a83472c1ba96028acd4edc"
+      }
+    },
+    {
+      "id": "rest_horse_walk",
+      "kind": "generation",
+      "generator": "rest",
+      "config": "rest_new",
+      "maskT_option": "s42",
+      "who": "animal",
+      "rig": "Truebones horse (species and rig seen in training)",
+      "condition": "the rig's rest (bind) pose",
+      "text": "An object walks forward.",
+      "frames": 60,
+      "fps": 30,
+      "seed": 0,
+      "seen": "rig seen in training (Truebones horse clips of the UniML3D train split)",
+      "checkpoints": {
+        "tokenizer": {
+          "file": "samor_rest_s1_tokenizer.pth",
+          "sha256": "a5ba7a9fcee3c1fd8ff63db01527cd6ebd90e458a3cf55493ea1b24e8890fc84"
+        },
+        "maskT": {
+          "file": "samor_rest_maskT_NEW_s42_step25000.pth",
+          "sha256": "44066002b6765a687650f7a6c25488746e314fbe54624dc2f5511f5387c8d92c"
+        },
+        "resT": {
+          "file": "samor_rest_resT_B1_step8000.pth",
+          "sha256": "f09e84a835b7bd4e5382918b2f89e58170a5d639ead51037153eae7b3f2c7c83"
+        }
+      },
+      "facts": {
+        "root_travel": 1.44,
+        "root_height_range": [
+          0.63,
+          0.7
+        ]
+      },
+      "media": {
+        "mp4": "media/rest_horse_walk.mp4",
+        "gif": "media/rest_horse_walk.gif",
+        "png": "media/rest_horse_walk.png",
+        "json": "media/rest_horse_walk.json"
+      },
+      "command": "samor generate --config rest --motion <horse motion>.npz --proc <horse proc>.npz --text \"An object walks forward.\" --seconds 2 --seeds 0 --out rest_horse_walk.npz",
+      "command_verified": "re-run with the installed package: arrays identical to this result",
+      "input_dependency": "the rig's UniML3D-converted motion + processed-rig files (third-party asset; not distributed)",
+      "presentation": {
+        "frames": 60,
+        "fps": 30.0,
+        "gif_seconds": 2.0,
+        "source_frames": 60,
+        "display_frame_range": [
+          0,
+          60
+        ],
+        "frame_range_convention": "zero-based, end exclusive",
+        "positions_unchanged": true,
+        "renderer": "Blender 4.0 Cycles",
+        "panels": [
+          "SKELETON",
+          "MESH"
+        ],
+        "materials": "original asset materials and UVs",
+        "texture_images": [
+          {
+            "name": "texmap0",
+            "size": [
+              1024,
+              1024
+            ],
+            "packed": true
+          },
+          {
+            "name": "texmap1",
+            "size": [
+              1024,
+              1024
+            ],
+            "packed": true
+          },
+          {
+            "name": "texmap2",
+            "size": [
+              1024,
+              1024
+            ],
+            "packed": true
+          },
+          {
+            "name": "texmap3",
+            "size": [
+              1024,
+              1024
+            ],
+            "packed": true
+          },
+          {
+            "name": "texmap4",
+            "size": [
+              1024,
+              1024
+            ],
+            "packed": true
+          }
+        ]
+      },
+      "media_sha256": {
+        "mp4": "1828b64248bffedf28379b13d78ee631474e3e71e9622d3190bc7bd26dd643f2",
+        "gif": "eaac3cdae65a0ffd8d160ddea376c85aec44bc3eaa1bae217a5809528d41837f",
+        "png": "4905864d884c9c0f57c8de969dea9a086def0c2c642551fae6f8b7bb9cf3bec8",
+        "json": "22c5591732f852c704ed9a32839b2a2e65ebe4bd84c75eda86350eb9c9df2933"
+      }
+    },
+    {
+      "id": "ff_dog2_walk_s0",
+      "kind": "generation",
+      "generator": "firstframe",
+      "config": "firstframe_r33_expo",
+      "maskT_option": "s42",
+      "who": "animal",
+      "rig": "Truebones Dog2 (rig seen in generator training)",
+      "condition": "standing first-frame pose from an unrelated Dog2 motion",
+      "text": "An object walks in place with its tail wagging.",
+      "frames": 64,
+      "fps": 30,
+      "seed": 0,
+      "seen": "Truebones Dog2 is in the MaskT / ResT training data",
+      "checkpoints": {
+        "tokenizer": {
+          "id": "ff_s1_ep83",
+          "file": "samor_firstframe_s1_ep83.pth",
+          "sha256": "48affca145215dcd9e4704b35b3d2a20e7f97ce4f18eec3c5c961f0cd42e17d1"
+        },
+        "maskT": {
+          "id": "ff_r33_expo_maskT_s42",
+          "file": "samor_firstframe_r33_expo_maskT_s42_step6000.pth",
+          "sha256": "90ccce06a0e6cd0c05a9f3e630c196da0d5e7b7a9753291058a4c5ec77d630b8"
+        },
+        "resT": {
+          "id": "ff_updated_resT_s42",
+          "file": "samor_firstframe_updated_v2_resT_s42_step8000.pth",
+          "sha256": "c94eb12cc84ff087cac15e55b0a642363abf4e0f99335f78cb100d4db48433c8"
+        }
+      },
+      "package": "0.1.0rc1",
+      "media": {
+        "gif": "media/ff_dog2_walk_s0.gif",
+        "mp4": "media/ff_dog2_walk_s0.mp4",
+        "png": "media/ff_dog2_walk_s0.png",
+        "json": "media/ff_dog2_walk_s0.json",
+        "full_mp4": "media/ff_dog2_walk_s0_full.mp4"
+      },
+      "npz_sha256": "0b2f1d98aae17d07b0f5240eec60d8cf0676bab8f950cabd02477f32347a0c51",
+      "selection": "Visually selected from three quadruped rigs and two generation seeds per rig; curated example, not a benchmark.",
+      "command": "samor generate --config firstframe --rig-json dog2_first_frame.json --text \"An object walks in place with its tail wagging.\" --frames 64 --seeds 0 --out ff_dog2_walk_s0.npz",
+      "command_verified": {
+        "identical_tokens": true,
+        "identical_positions": true
+      },
+      "presentation": {
+        "frames": 48,
+        "fps": 30.0,
+        "gif_seconds": 1.6,
+        "source_frames": 64,
+        "display_frame_range": [
+          0,
+          48
+        ],
+        "frame_range_convention": "zero-based, end exclusive",
+        "positions_unchanged": true,
+        "renderer": "Blender 4.0 Cycles",
+        "panels": [
+          "SKELETON",
+          "MESH"
+        ],
+        "materials": "original asset materials and UVs",
+        "texture_images": [
+          {
+            "name": "texmap0",
+            "size": [
+              1024,
+              1024
+            ],
+            "packed": true
+          },
+          {
+            "name": "texmap1",
+            "size": [
+              512,
+              512
+            ],
+            "packed": true
+          }
+        ]
+      },
+      "media_sha256": {
+        "gif": "8338a26beaf3e0139b21a936c004aefc99b5b9d6bb296cfc6d1ca40987bc54d0",
+        "mp4": "19b5680961624e4d67cc4107e13dd9dc4192ac457e0a1af6f4f3dc609ff61a20",
+        "png": "8b98d3204deb73ccf9dbe1822f9b595efbcf3ed84ab425fd3eaed770d7a1499a",
+        "json": "a1280ae39f93dd8e7c6ba397c3ed63775d54acbdc414cf4fd4693da47e1b811e",
+        "full_mp4": "5d9f8a96660bb5ffd9ab3019923579a6e76950836a8f333cc6cb13177b2561f0"
+      }
+    },
+    {
+      "id": "qual_run_human_to_chicken",
+      "kind": "transfer",
+      "paper_figure": "fig:transfer_qual (qualitative cross-topology transfer), panel Run",
+      "source": "human motion clip (AMASS, SMPL-22 skeleton)",
+      "target": "chicken (Truebones Zoo rig, 40 joints)",
+      "target_pose": "frame 0 of a chicken walk clip (matches the figure's first output frame)",
+      "frames": 64,
+      "fps": 20,
+      "checkpoint": {
+        "file": "samor_firstframe_s1_ep115_rvq4_transfer.pth",
+        "sha256": "bd772c6e6ec39e1c32ab2e3982f382f77765f071c27348dc7cc6d836c5033d7a"
+      },
+      "route": "samor transfer (S1 encode on the source, decode on the target; deterministic)",
+      "note": "The chicken's legs step with the human's leg swing.",
+      "facts": {
+        "release_vs_paper_figure_e2": 11.54,
+        "paper_K1_vs_paper_K8_e2": 20.23
+      },
+      "provenance_gap": "Paper figure checkpoint not established: the figure outputs (64 f, root-relative) carry no checkpoint record and the producing script is not in the repository; the original transfer route run with each of the 6 candidate first-frame S1 checkpoints of that period (both joint-name sources, frame-0 and rest-pose anchors) does not reproduce them (best max |diff| 0.15-0.40). The release route (transfer S1 ep115, the checkpoint of the paper's quantitative Mixamo transfer) is therefore shown on the same source clips and target skeletons, next to the figure as a labeled reference.",
+      "media": {
+        "mp4": "media/qual_run_human_to_chicken.mp4",
+        "gif": "media/qual_run_human_to_chicken.gif",
+        "png": "media/qual_run_human_to_chicken.png",
+        "json": "media/qual_run_human_to_chicken.json",
+        "paper_figure": "media/qual_run_human_to_chicken_paper_figure.png"
+      },
+      "command": "samor transfer --source qual_run_human_to_chicken_source.json --target qual_run_human_to_chicken_target.json --out qual_run_human_to_chicken.npz --preview qual_run_human_to_chicken.mp4",
+      "command_verified": "re-run with the installed package: arrays identical to this result",
+      "input_dependency": "the source clip and target pose as JSON (third-party data; not distributed)",
+      "presentation": {
+        "renderer": "Blender 4.0 Cycles",
+        "panels": [
+          "SOURCE MOTION",
+          "TRANSFERRED MOTION"
+        ],
+        "positions_unchanged": true
+      },
+      "media_sha256": {
+        "gif": "b89e70fdffc0094b9ac4e1c7a900713336e846fe030b32022c15cc7c9eccccd8",
+        "mp4": "739742b89a081078e8df0ef02eb6933b5150490131584e8601174bb9295152ef",
+        "png": "b50da60545b0595b9fabda98ce97994efd9fbf2f63e25f6441ff3a06bbe38080",
+        "json": "47a66c606d57de76f7a2b601b08a31d98684b1d432e2deb0b00c85e36cd81f20"
+      }
+    },
+    {
+      "id": "qual_dance_human_to_humanoid",
+      "kind": "transfer",
+      "paper_figure": "fig:transfer_qual (qualitative cross-topology transfer), panel Dance",
+      "source": "human motion clip (AMASS, SMPL-22 skeleton)",
+      "target": "humanoid Objaverse-XL character (34 joints)",
+      "target_pose": "the figure's own stored target pose (arms horizontal)",
+      "frames": 64,
+      "fps": 20,
+      "checkpoint": {
+        "file": "samor_firstframe_s1_ep115_rvq4_transfer.pth",
+        "sha256": "bd772c6e6ec39e1c32ab2e3982f382f77765f071c27348dc7cc6d836c5033d7a"
+      },
+      "route": "samor transfer (S1 encode on the source, decode on the target; deterministic)",
+      "note": "Follows the arm raises of the source.",
+      "facts": {
+        "release_vs_paper_figure_e2": 5.14,
+        "paper_K1_vs_paper_K8_e2": 13.7
+      },
+      "provenance_gap": "Paper figure checkpoint not established: the figure outputs (64 f, root-relative) carry no checkpoint record and the producing script is not in the repository; the original transfer route run with each of the 6 candidate first-frame S1 checkpoints of that period (both joint-name sources, frame-0 and rest-pose anchors) does not reproduce them (best max |diff| 0.15-0.40). The release route (transfer S1 ep115, the checkpoint of the paper's quantitative Mixamo transfer) is therefore shown on the same source clips and target skeletons, next to the figure as a labeled reference.",
+      "media": {
+        "mp4": "media/qual_dance_human_to_humanoid.mp4",
+        "gif": "media/qual_dance_human_to_humanoid.gif",
+        "png": "media/qual_dance_human_to_humanoid.png",
+        "json": "media/qual_dance_human_to_humanoid.json",
+        "paper_figure": "media/qual_dance_human_to_humanoid_paper_figure.png"
+      },
+      "command": "samor transfer --source qual_dance_human_to_humanoid_source.json --target qual_dance_human_to_humanoid_target.json --out qual_dance_human_to_humanoid.npz --preview qual_dance_human_to_humanoid.mp4",
+      "command_verified": "re-run with the installed package: arrays identical to this result",
+      "input_dependency": "the source clip and target pose as JSON (third-party data; not distributed)",
+      "presentation": {
+        "renderer": "Blender 4.0 Cycles",
+        "panels": [
+          "SOURCE MOTION",
+          "TRANSFERRED MOTION"
+        ],
+        "positions_unchanged": true
+      },
+      "media_sha256": {
+        "gif": "9655073e289ed83ced7bd0a865439bfb5659ae28697b6ce82b6e35ab40d32375",
+        "mp4": "df430130ab6a22efbfc8fd52c3a896bb79616d22ca2cb4c20115b6c6f3e709d1",
+        "png": "90d31219e67240b0f4734a84af27c2db92d3cc8eb8b13625d7f97da1bbde1d1f",
+        "json": "f34c3cd5cd66d0c8ea0de974ec865f15515def5996646395a9282f2d43cce062"
+      }
+    },
+    {
+      "id": "qual_tailwhip_crocodile_to_lion",
+      "kind": "transfer",
+      "paper_figure": "fig:transfer_qual (qualitative cross-topology transfer), panel Tail Whip",
+      "source": "crocodile tail whip (Truebones Zoo, 38 joints)",
+      "target": "lion (Truebones Zoo rig, 31 joints)",
+      "target_pose": "frame 0 of a lion walk clip (matches the figure's first output frame)",
+      "frames": 64,
+      "fps": 30,
+      "checkpoint": {
+        "file": "samor_firstframe_s1_ep115_rvq4_transfer.pth",
+        "sha256": "bd772c6e6ec39e1c32ab2e3982f382f77765f071c27348dc7cc6d836c5033d7a"
+      },
+      "route": "samor transfer (S1 encode on the source, decode on the target; deterministic)",
+      "note": "The lion's body follows the crocodile's low, sweeping motion; it also turns during the clip (root moves 0.18).",
+      "facts": {
+        "release_vs_paper_figure_e2": 11.46,
+        "paper_K1_vs_paper_K8_e2": 23.15
+      },
+      "provenance_gap": "Paper figure checkpoint not established: the figure outputs (64 f, root-relative) carry no checkpoint record and the producing script is not in the repository; the original transfer route run with each of the 6 candidate first-frame S1 checkpoints of that period (both joint-name sources, frame-0 and rest-pose anchors) does not reproduce them (best max |diff| 0.15-0.40). The release route (transfer S1 ep115, the checkpoint of the paper's quantitative Mixamo transfer) is therefore shown on the same source clips and target skeletons, next to the figure as a labeled reference.",
+      "media": {
+        "mp4": "media/qual_tailwhip_crocodile_to_lion.mp4",
+        "gif": "media/qual_tailwhip_crocodile_to_lion.gif",
+        "png": "media/qual_tailwhip_crocodile_to_lion.png",
+        "json": "media/qual_tailwhip_crocodile_to_lion.json",
+        "paper_figure": "media/qual_tailwhip_crocodile_to_lion_paper_figure.png"
+      },
+      "command": "samor transfer --source qual_tailwhip_crocodile_to_lion_source.json --target qual_tailwhip_crocodile_to_lion_target.json --out qual_tailwhip_crocodile_to_lion.npz --preview qual_tailwhip_crocodile_to_lion.mp4",
+      "command_verified": "re-run with the installed package: arrays identical to this result",
+      "input_dependency": "the source clip and target pose as JSON (third-party data; not distributed)",
+      "presentation": {
+        "renderer": "Blender 4.0 Cycles",
+        "panels": [
+          "SOURCE MOTION",
+          "TRANSFERRED MOTION"
+        ],
+        "positions_unchanged": true
+      },
+      "media_sha256": {
+        "gif": "755a4594833ce7eaeb4b83080f2bf570511f9c6df4de7bb95ea062515cbe7207",
+        "mp4": "4e3c8e3d16e54ba8bbf4b2fc886fbabdfa6a1c87e97bf77fce4e0b7849d4d13e",
+        "png": "18ac249de0edc96fc04b8067b020a307a91c4a2fb6111012900ed5e06fc618f2",
+        "json": "2c99bd57e0632e73f2f48141affe3f26dab3621166bc0471ec9c4ca92ab7a5e1"
+      }
+    },
+    {
+      "id": "qual_wingflap_eagle_to_human",
+      "kind": "transfer",
+      "paper_figure": "fig:transfer_qual (qualitative cross-topology transfer), panel Wing Flap",
+      "source": "eagle take-off (Truebones Zoo, 51 joints)",
+      "target": "human (AMASS SMPL-22 skeleton, 22 joints)",
+      "target_pose": "frame 0 of an AMASS standing clip (several AMASS standing poses match the figure equally well; the figure's exact one is not identified)",
+      "frames": 64,
+      "fps": 30,
+      "checkpoint": {
+        "file": "samor_firstframe_s1_ep115_rvq4_transfer.pth",
+        "sha256": "bd772c6e6ec39e1c32ab2e3982f382f77765f071c27348dc7cc6d836c5033d7a"
+      },
+      "route": "samor transfer (S1 encode on the source, decode on the target; deterministic)",
+      "note": "The arms flap with the eagle's wings.",
+      "facts": {
+        "release_vs_paper_figure_e2": 5.83,
+        "paper_K1_vs_paper_K8_e2": 12.21
+      },
+      "provenance_gap": "Paper figure checkpoint not established: the figure outputs (64 f, root-relative) carry no checkpoint record and the producing script is not in the repository; the original transfer route run with each of the 6 candidate first-frame S1 checkpoints of that period (both joint-name sources, frame-0 and rest-pose anchors) does not reproduce them (best max |diff| 0.15-0.40). The release route (transfer S1 ep115, the checkpoint of the paper's quantitative Mixamo transfer) is therefore shown on the same source clips and target skeletons, next to the figure as a labeled reference.",
+      "media": {
+        "mp4": "media/qual_wingflap_eagle_to_human.mp4",
+        "gif": "media/qual_wingflap_eagle_to_human.gif",
+        "png": "media/qual_wingflap_eagle_to_human.png",
+        "json": "media/qual_wingflap_eagle_to_human.json",
+        "paper_figure": "media/qual_wingflap_eagle_to_human_paper_figure.png"
+      },
+      "command": "samor transfer --source qual_wingflap_eagle_to_human_source.json --target qual_wingflap_eagle_to_human_target.json --out qual_wingflap_eagle_to_human.npz --preview qual_wingflap_eagle_to_human.mp4",
+      "command_verified": "re-run with the installed package: arrays identical to this result",
+      "input_dependency": "the source clip and target pose as JSON (third-party data; not distributed)",
+      "presentation": {
+        "renderer": "Blender 4.0 Cycles",
+        "panels": [
+          "SOURCE MOTION",
+          "TRANSFERRED MOTION"
+        ],
+        "positions_unchanged": true
+      },
+      "media_sha256": {
+        "gif": "5f705ff47784a3e19dce6e4a07fe6b4d4371c13a67b5150faeb639b64741688a",
+        "mp4": "96f66db15919bb912f61ba27b8a31804fb2a3388fafe6c965db61b9ef489fe9e",
+        "png": "4fb58a01917c0bea8508d8f653e2ff0d9126d1b3ad89157a67f23439c185533e",
+        "json": "e207a401baaaa15350ae87d9ded1e93f88ac89fc419f860ebdd7a01bd09c3eaa"
+      }
+    }
+  ],
+  "note": "Rendered previews only. Original third-party source assets are not included. See README.md for provenance and limitations."
+}

@@ -1,0 +1,122 @@
+{
+ "config": "rest_new",
+ "family": "rest",
+ "variant": "NEW",
+ "maskT_option": "s42",
+ "seed": 0,
+ "n_frames": 60,
+ "fps": 30,
+ "anchor": "rest",
+ "edge_scheme": "chain8",
+ "rig_fingerprint": "3f5b59e0e14eeaed65e5bfc846cb1b7ffaad34cece4a946e25c1ecf8ff41c4df",
+ "text": "An object walks forward.",
+ "weights": {
+  "tokenizer": "rest_s1",
+  "maskT": "rest_maskT_NEW_s42",
+  "resT": "rest_resT_B1"
+ },
+ "mode": "single",
+ "seams": [],
+ "seconds": 2.0,
+ "root": "world = body + root_path; root_path x, y start at (0, 0), z = root height above the ground",
+ "checkpoints": {
+  "tokenizer": {
+   "id": "rest_s1",
+   "file": "samor_rest_s1_tokenizer.pth",
+   "sha256": "a5ba7a9fcee3c1fd8ff63db01527cd6ebd90e458a3cf55493ea1b24e8890fc84"
+  },
+  "maskT": {
+   "id": "rest_maskT_NEW_s42",
+   "file": "samor_rest_maskT_NEW_s42_step25000.pth",
+   "sha256": "44066002b6765a687650f7a6c25488746e314fbe54624dc2f5511f5387c8d92c"
+  },
+  "resT": {
+   "id": "rest_resT_B1",
+   "file": "samor_rest_resT_B1_step8000.pth",
+   "sha256": "f09e84a835b7bd4e5382918b2f89e58170a5d639ead51037153eae7b3f2c7c83"
+  }
+ },
+ "tokenizer_hash": "af09e5051df889122c9b1924e58915a7b365e00a368b3e89bda41868082a6fba",
+ "title": "Rest-pose generator",
+ "encoders": {
+  "names": {
+   "library": "openai clip",
+   "model": "ViT-B/32",
+   "file": "$SAMOR_ENCODER_CACHE/clip/ViT-B-32.pt"
+  },
+  "text": {
+   "library": "open_clip",
+   "version": "2.32.0",
+   "model": "ViT-L-14",
+   "pretrained": "laion2b_s32b_b82k",
+   "source": "Hugging Face hub (download or hub cache)",
+   "cache_dir": "$SAMOR_ENCODER_CACHE/open_clip"
+  },
+  "SAMOR_ENCODER_CACHE": "set"
+ },
+ "environment": {
+  "python": "3.10.22",
+  "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39",
+  "torch": "2.4.1+cu121",
+  "torch_cuda": "12.1",
+  "numpy": "1.24.4",
+  "gpu": "NVIDIA L40S",
+  "samor": "0.1.0rc1"
+ },
+ "arrays": {
+  "world": {
+   "shape": [
+    60,
+    21,
+    3
+   ],
+   "dtype": "float32"
+  },
+  "body": {
+   "shape": [
+    60,
+    21,
+    3
+   ],
+   "dtype": "float32"
+  },
+  "root_path": {
+   "shape": [
+    60,
+    3
+   ],
+   "dtype": "float32"
+  },
+  "tokens": {
+   "shape": [
+    15,
+    9,
+    6
+   ],
+   "dtype": "int16"
+  },
+  "input_joints": {
+   "shape": [
+    21,
+    3
+   ],
+   "dtype": "float32"
+  },
+  "parents": {
+   "shape": [
+    21
+   ],
+   "dtype": "int32"
+  },
+  "joint_names": {
+   "shape": [
+    21
+   ],
+   "dtype": "<U13"
+  }
+ },
+ "npz": "rest.npz",
+ "npz_sha256": "d4bda6bdaee025ea2fb4832f17e6d6f200690bcf68c88cc31efb3b84e8ce7a80",
+ "created_utc": "2026-12-08T23:32:17Z",
+ "input": "examples/toy_rig.py rest_pose('humanoid')"
+}

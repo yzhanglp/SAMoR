@@ -1,0 +1,67 @@
+{
+ "_note": "Recipe of the released rest MaskT NEW (training seed 42; seed 43 = same with seed 43). Values copied from the embedded train_config of runs/r29_NEW_s42/snaps/step25000.pth; the released weights are the ONLINE step-25000 snapshot. Replace every <...> placeholder.",
+ "tokenizer": "rest_s1",
+ "motions_dir": "<UNIML3D_VIEW>/R_bindrest/motions",
+ "proc_dir": "<UNIML3D_VIEW>/R_bindrest/proc",
+ "cache_dir": "<REST_TOKEN_CACHE_DIR>",
+ "clip_meta": "<UNIML3D_VIEW>/clip_meta.json",
+ "text_variants": "<REST_TOKEN_CACHE_DIR>/text_variants.npz",
+ "val_sids_file": "<UNIML3D_VIEW>/splits/val_tune_v3.txt",
+ "arch_config": null,
+ "log_dir": "<OUTPUT_DIR>",
+ "snap_dir": "<OUTPUT_DIR>/snaps",
+ "kind": "maskT",
+ "seed": 42,
+ "batch_size": 32,
+ "lr": 0.0002,
+ "weight_decay": 0.0001,
+ "warmup": 2500,
+ "lr_floor": 0.05,
+ "max_steps": 25000,
+ "min_steps": 25000,
+ "patience": 100000,
+ "val_every": 1000,
+ "val_seed": 1234,
+ "val_batch": 64,
+ "cond_drop_prob": 0.1,
+ "name_dropout": 0.3,
+ "label_smoothing": 0.1,
+ "force_mask_prob": 0.1,
+ "prefix_prob": 0.5,
+ "prefix_kmax": 15,
+ "grad_clip": 0.5,
+ "mask_strategy": "orig",
+ "window_weighting": "unimate_mixture",
+ "source_weights": {
+  "objaverse": 0.594,
+  "mixamo": 0.223,
+  "truebones": 0.183
+ },
+ "type_alpha": 0.5,
+ "text_variant_p": [
+  0.4,
+  0.35,
+  0.25
+ ],
+ "r22_wholeclip": true,
+ "arch_override": {
+  "r19_tok_scale": "sqrt"
+ },
+ "ckpt_steps": [
+  10000,
+  25000
+ ],
+ "r26_ema": {
+  "decay": 0.9999
+ },
+ "r26_views": {
+  "short_p": 0.5,
+  "crop_npz": "<CROP_ELIGIBILITY_NPZ (rows matched by sid)>"
+ },
+ "r26_aug": {
+  "topo_p": 0.25,
+  "topo_npz": "<TOPO_VIEWS_NPZ (rows matched by sid)>",
+  "jitter_p": 0.5,
+  "jitter_sigma": 0.01
+ }
+}

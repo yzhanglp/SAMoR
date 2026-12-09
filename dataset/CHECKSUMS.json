@@ -1,0 +1,11 @@
+{
+ "file": "samor_oxl_captions_v1.jsonl",
+ "sha256": "27d1d6d686df7515efa53c1b6c91aab4c69340a839e5f5d615cf11131bfbbaba",
+ "bytes": 10292388,
+ "rows": 61386,
+ "captions": 119777,
+ "fields": [
+  "oxl_sha256",
+  "captions"
+ ]
+}

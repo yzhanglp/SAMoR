@@ -1,0 +1,117 @@
+{
+ "family": "rest",
+ "status": "available",
+ "slots": {
+  "body": 8,
+  "root": 1
+ },
+ "root_generation": true,
+ "anchor": {
+  "type": "rest",
+  "tpose_from_frame0": false,
+  "description": "Bind/rest pose joint positions (fk_tpose), root-centred. Verified bind/rest of the source asset, not necessarily a humanoid canonical T-pose.",
+  "coordinates": "Z-up, +Y forward, character right = +X; skeleton-normalised units (max |bind joint - root| = 0.94), NOT centimetres"
+ },
+ "skeleton": {
+  "max_joints": 72,
+  "edge_scheme": "chain8",
+  "edge_scheme_note": "8-type kinematic-chain edges, as the UniML3D training loader."
+ },
+ "names": {
+  "model": "ViT-B/32",
+  "library": "openai clip",
+  "clean": "samor.data.names.clean_joint_name",
+  "empty_fallback": "joint",
+  "l2_normalize": true,
+  "name_known": "canonicalize_joint_name(raw) != [UNK]",
+  "device": "cpu",
+  "truncate": true,
+  "note": "UniML3D preprocessing recipe. When a processed rig file (proc npz) is supplied its precomputed name_embs/name_known are used unchanged (they additionally fall back to the dataset-provided clean name for unknown raw names)."
+ },
+ "text": {
+  "model": "ViT-L-14",
+  "pretrained": "laion2b_s32b_b82k",
+  "library": "open_clip",
+  "feature": "pooled encode_text",
+  "l2_normalize": true,
+  "device": "cpu",
+  "batch": 64,
+  "note": "Current convention: L2-normalised pooled feature computed on CPU (the recipe that produced the training caption embeddings)."
+ },
+ "fps": 30,
+ "frames": {
+  "default": 60,
+  "trained_window": 64,
+  "max": null,
+  "min": 1
+ },
+ "root": {
+  "schema": "fixed_xy_height_v1",
+  "channels": [
+   "delta_x_per_frame",
+   "delta_y_per_frame",
+   "height_above_ground"
+  ],
+  "normalisation": "per-channel mean/std stored in the S1 checkpoint (training clips only)",
+  "placement": "xy integrated once from start_xy = (0, 0); height absolute"
+ },
+ "sampler": {
+  "kind": "fullmask",
+  "mode": "auto",
+  "mode_note": "auto = 'single' (one full-MASK window over all N=ceil(frames/4) tokens) when N <= 16, else 'continue' (16-token windows, hop 8, earlier tokens kept)",
+  "num_steps": 10,
+  "schedule": "linear",
+  "order": "confidence",
+  "topk": 0.9,
+  "topk_note": "keeps the top ceil((1-0.9)*512) = 52 logits",
+  "temperature": 1.0,
+  "cfg_scale": 3.0,
+  "null_condition": "text feature zeroed, skeleton kept",
+  "rng": "torch.Generator(device).manual_seed(seed)",
+  "continue_hop": 8,
+  "residual": {
+   "chunk_tokens": 16,
+   "topk_keep": "ceil(0.1*512) = 52",
+   "temperature": 1.0,
+   "cfg_scale": 1.0,
+   "seed": 0,
+   "note": "ResT levels 1..5 per 16-token chunk with its own generator seeded 0 (independent of the generation seed)"
+  }
+ },
+ "decode": {
+  "kind": "longseq_v1",
+  "policy": "D2",
+  "encode_policy": "E1",
+  "start_xy": [
+   0.0,
+   0.0
+  ],
+  "strategy_hash": "271adfb29c84732c006f26173bc5b85a4d3f7962e08bcb8faef1dcfc7a0c466b",
+  "code_sha256": "97b2fec9569775e153871502e03621f5de8e2e37a33d33f495e6173a345766c2",
+  "output": "body (T, J, 3) root-relative, root_path (T, 3), world = body + root_path"
+ },
+ "cache": {
+  "format": "samor_token_cache_v2_longseq__r17_v3src_v1",
+  "tokenizer_hash": "af09e5051df889122c9b1924e58915a7b365e00a368b3e89bda41868082a6fba",
+  "strategy_hash": "271adfb29c84732c006f26173bc5b85a4d3f7962e08bcb8faef1dcfc7a0c466b",
+  "num_tokens": 9,
+  "root_schema": "fixed_xy_height_v1",
+  "fps": 30,
+  "window": 64
+ },
+ "name": "rest_new",
+ "variant": "NEW",
+ "label": "Rest-pose generator: rest S1 + ResT B1 + MaskT NEW. Condition: the asset's bind (rest) pose as aligned by the UniML3D processing (root-centred, common facing and scale; not a shared canonical T-pose). Generates body motion and a root trajectory at 30 fps. Trained on the UniML3D three-source train split plus MANN dog clips. This is not the paper's setting: the paper conditions on the first frame.",
+ "weights": {
+  "tokenizer": "rest_s1",
+  "resT": "rest_resT_B1",
+  "maskT_options": {
+   "s42": "rest_maskT_NEW_s42",
+   "s43": "rest_maskT_NEW_s43"
+  },
+  "maskT_default": "s42"
+ },
+ "format": "samor_generator_config_v1",
+ "tier": "main",
+ "title": "Rest-pose generator"
+}

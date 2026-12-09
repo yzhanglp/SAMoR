@@ -1,0 +1,141 @@
+{
+  "config": "firstframe_r33_expo",
+  "family": "firstframe",
+  "variant": "r33_expo",
+  "maskT_option": "s42",
+  "seed": 0,
+  "n_frames": 64,
+  "fps": 30,
+  "anchor": "first_frame",
+  "edge_scheme": "chain8",
+  "rig_fingerprint": "2107ad10a1221c9ecf1ec59fb221fd0a3ddc4b6d8e7f359098e282bfefc3e449",
+  "text": "An object walks in place with its tail wagging.",
+  "weights": {
+    "tokenizer": "ff_s1_ep83",
+    "maskT": "ff_r33_expo_maskT_s42",
+    "resT": "ff_updated_resT_s42"
+  },
+  "mode": "single",
+  "seconds": 2.1333333333333333,
+  "root": "root-free: positions as generated, no global trajectory",
+  "checkpoints": {
+    "tokenizer": {
+      "id": "ff_s1_ep83",
+      "file": "samor_firstframe_s1_ep83.pth",
+      "sha256": "48affca145215dcd9e4704b35b3d2a20e7f97ce4f18eec3c5c961f0cd42e17d1"
+    },
+    "maskT": {
+      "id": "ff_r33_expo_maskT_s42",
+      "file": "samor_firstframe_r33_expo_maskT_s42_step6000.pth",
+      "sha256": "90ccce06a0e6cd0c05a9f3e630c196da0d5e7b7a9753291058a4c5ec77d630b8"
+    },
+    "resT": {
+      "id": "ff_updated_resT_s42",
+      "file": "samor_firstframe_updated_v2_resT_s42_step8000.pth",
+      "sha256": "c94eb12cc84ff087cac15e55b0a642363abf4e0f99335f78cb100d4db48433c8"
+    }
+  },
+  "tokenizer_hash": "72485c35c98ca18898e1fb6343a2be50091cd3d47ac3fab1c291c79dabdf69e6",
+  "title": "First-frame generator",
+  "encoders": {
+    "names": {
+      "library": "openai clip",
+      "model": "ViT-B/32",
+      "file": "$SAMOR_ENCODER_CACHE/clip/ViT-B-32.pt"
+    },
+    "text": {
+      "library": "open_clip",
+      "version": "2.32.0",
+      "model": "ViT-L-14",
+      "pretrained": "laion2b_s32b_b82k",
+      "source": "Hugging Face hub (download or hub cache)",
+      "cache_dir": "$SAMOR_ENCODER_CACHE/open_clip"
+    },
+    "SAMOR_ENCODER_CACHE": "set"
+  },
+  "environment": {
+    "python": "3.10.22",
+    "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39",
+    "torch": "2.4.1+cu121",
+    "torch_cuda": "12.1",
+    "numpy": "1.24.4",
+    "gpu": "NVIDIA L40S",
+    "samor": "0.1.0rc1"
+  },
+  "arrays": {
+    "positions": {
+      "shape": [
+        64,
+        50,
+        3
+      ],
+      "dtype": "float32"
+    },
+    "tokens": {
+      "shape": [
+        16,
+        8,
+        6
+      ],
+      "dtype": "int16"
+    },
+    "input_joints": {
+      "shape": [
+        50,
+        3
+      ],
+      "dtype": "float32"
+    },
+    "parents": {
+      "shape": [
+        50
+      ],
+      "dtype": "int32"
+    },
+    "joint_names": {
+      "shape": [
+        50
+      ],
+      "dtype": "<U22"
+    }
+  },
+  "npz": "result.npz",
+  "npz_sha256": "0b2f1d98aae17d07b0f5240eec60d8cf0676bab8f950cabd02477f32347a0c51",
+  "created_utc": "2026-12-09T00:08:57Z",
+  "presentation": {
+    "frames": 48,
+    "fps": 30.0,
+    "gif_seconds": 1.6,
+    "source_frames": 64,
+    "display_frame_range": [
+      0,
+      48
+    ],
+    "frame_range_convention": "zero-based, end exclusive",
+    "positions_unchanged": true,
+    "renderer": "Blender 4.0 Cycles",
+    "panels": [
+      "SKELETON",
+      "MESH"
+    ],
+    "materials": "original asset materials and UVs",
+    "texture_images": [
+      {
+        "name": "texmap0",
+        "size": [
+          1024,
+          1024
+        ],
+        "packed": true
+      },
+      {
+        "name": "texmap1",
+        "size": [
+          512,
+          512
+        ],
+        "packed": true
+      }
+    ]
+  }
+}

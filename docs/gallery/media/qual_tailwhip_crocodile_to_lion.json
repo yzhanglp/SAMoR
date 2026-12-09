@@ -1,0 +1,107 @@
+{
+ "kind": "transfer",
+ "method": "S1 encode(source motion; condition = source frame 0, names, graph) -> part tokens -> S1 decode(tokens; condition = target pose, names, graph). Deterministic. No rotation copy, no IK, no root trajectory.",
+ "n_frames": 64,
+ "source_rig_fingerprint": "ab1667ac19c833dcb492d51c7d837e9f8016a1ddc56e2a4d9302118d2cf56952",
+ "target_rig_fingerprint": "698db5f96139c5c048bd6f904049bd398e80aa924d13490154b5b6c188267150",
+ "velocity": "forward difference, v[-1] = v[-2]",
+ "checkpoint": {
+  "id": "ff_s1_ep115_rvq4_transfer",
+  "file": "samor_firstframe_s1_ep115_rvq4_transfer.pth",
+  "sha256": "bd772c6e6ec39e1c32ab2e3982f382f77765f071c27348dc7cc6d836c5033d7a"
+ },
+ "tokenizer_hash": "b054c0b2e345c830c32defdad4f760a8187c3024d8e72b7bd7f4436fa4c3b670",
+ "fps": 30,
+ "root": "root-free: the root stays at the target pose root, no trajectory is generated",
+ "arrays": {
+  "positions": {
+   "shape": [
+    64,
+    31,
+    3
+   ],
+   "dtype": "float32"
+  },
+  "parents": {
+   "shape": [
+    31
+   ],
+   "dtype": "int32"
+  },
+  "joint_names": {
+   "shape": [
+    31
+   ],
+   "dtype": "<U16"
+  },
+  "source_positions": {
+   "shape": [
+    64,
+    38,
+    3
+   ],
+   "dtype": "float32"
+  },
+  "source_parents": {
+   "shape": [
+    38
+   ],
+   "dtype": "int32"
+  },
+  "source_names": {
+   "shape": [
+    38
+   ],
+   "dtype": "<U15"
+  },
+  "target_anchor": {
+   "shape": [
+    31,
+    3
+   ],
+   "dtype": "float32"
+  },
+  "tokens": {
+   "shape": [
+    16,
+    8,
+    4
+   ],
+   "dtype": "int16"
+  }
+ },
+ "names": {
+  "model": "ViT-B/32",
+  "library": "openai clip",
+  "clean": "samor.data.names.clean_joint_name",
+  "empty_fallback": "joint",
+  "l2_normalize": true,
+  "name_known": "canonicalize_joint_name(raw) != [UNK]",
+  "device": "cpu",
+  "truncate": true
+ },
+ "encoders": {
+  "names": {
+   "library": "openai clip",
+   "model": "ViT-B/32",
+   "file": "$SAMOR_ENCODER_CACHE/clip/ViT-B-32.pt"
+  },
+  "SAMOR_ENCODER_CACHE": "set"
+ },
+ "environment": {
+  "python": "3.10.22",
+  "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39",
+  "torch": "2.4.1+cu121",
+  "torch_cuda": "12.1",
+  "numpy": "1.24.4",
+  "gpu": "NVIDIA L40S",
+  "samor": "0.1.0.dev20261208+r40"
+ },
+ "npz": "qual_tailwhip_crocodile_to_lion.npz",
+ "npz_sha256": "8e73bcfdac67c4ca405ba359ec02581783f8135352f9186393c274f384c5c22c",
+ "created_utc": "2026-12-08T23:07:10Z",
+ "source": "qual_tailwhip_crocodile_to_lion_source.json",
+ "target": "qual_tailwhip_crocodile_to_lion_target.json",
+ "prepared": false,
+ "scale": null
+}

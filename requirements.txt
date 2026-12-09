@@ -1,0 +1,16 @@
+# Tested set (R38 fresh install: Python 3.10, Linux x86-64, NVIDIA GPU). The PyPI torch 2.4.1 wheel for Linux is the CUDA 12.1
+# build; for another CUDA version install torch/torchvision from https://download.pytorch.org/whl/ first.
+torch==2.4.1
+torchvision==0.19.1
+numpy==1.24.4
+einops==0.8.1
+open_clip_torch==2.32.0                 # text encoder (ViT-L-14 laion2b_s32b_b82k; weights downloaded on first use)
+ftfy==6.3.1
+regex==2026.9.29
+tqdm==4.70.1
+packaging==26.4
+# joint-name encoder: OpenAI CLIP (package "clip" 1.0), pinned commit; ViT-B/32 weights downloaded on first use
+clip @ https://github.com/openai/CLIP/archive/dcba3cb2e2827b402d2701e7e1c7d9fed8a20ef1.zip
+# optional, for `samor preview` (stick-figure MP4/GIF)
+matplotlib==3.10.9
+imageio-ffmpeg==0.8.2

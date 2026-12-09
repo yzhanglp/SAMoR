@@ -1,0 +1,107 @@
+{
+ "kind": "transfer",
+ "method": "S1 encode(source motion; condition = source frame 0, names, graph) -> part tokens -> S1 decode(tokens; condition = target pose, names, graph). Deterministic. No rotation copy, no IK, no root trajectory.",
+ "n_frames": 64,
+ "source_rig_fingerprint": "2521ec4527f13cea9bc73818050de048113ebaa5f6f0afa69c83d34b2436321e",
+ "target_rig_fingerprint": "ae663a72ec1761c8a94c74489af80dfbe351a8f864214e76d1ccb5214cd107fa",
+ "velocity": "forward difference, v[-1] = v[-2]",
+ "checkpoint": {
+  "id": "ff_s1_ep115_rvq4_transfer",
+  "file": "samor_firstframe_s1_ep115_rvq4_transfer.pth",
+  "sha256": "bd772c6e6ec39e1c32ab2e3982f382f77765f071c27348dc7cc6d836c5033d7a"
+ },
+ "tokenizer_hash": "b054c0b2e345c830c32defdad4f760a8187c3024d8e72b7bd7f4436fa4c3b670",
+ "fps": 20,
+ "root": "root-free: the root stays at the target pose root, no trajectory is generated",
+ "arrays": {
+  "positions": {
+   "shape": [
+    64,
+    34,
+    3
+   ],
+   "dtype": "float32"
+  },
+  "parents": {
+   "shape": [
+    34
+   ],
+   "dtype": "int32"
+  },
+  "joint_names": {
+   "shape": [
+    34
+   ],
+   "dtype": "<U21"
+  },
+  "source_positions": {
+   "shape": [
+    64,
+    22,
+    3
+   ],
+   "dtype": "float32"
+  },
+  "source_parents": {
+   "shape": [
+    22
+   ],
+   "dtype": "int32"
+  },
+  "source_names": {
+   "shape": [
+    22
+   ],
+   "dtype": "<U14"
+  },
+  "target_anchor": {
+   "shape": [
+    34,
+    3
+   ],
+   "dtype": "float32"
+  },
+  "tokens": {
+   "shape": [
+    16,
+    8,
+    4
+   ],
+   "dtype": "int16"
+  }
+ },
+ "names": {
+  "model": "ViT-B/32",
+  "library": "openai clip",
+  "clean": "samor.data.names.clean_joint_name",
+  "empty_fallback": "joint",
+  "l2_normalize": true,
+  "name_known": "canonicalize_joint_name(raw) != [UNK]",
+  "device": "cpu",
+  "truncate": true
+ },
+ "encoders": {
+  "names": {
+   "library": "openai clip",
+   "model": "ViT-B/32",
+   "file": "$SAMOR_ENCODER_CACHE/clip/ViT-B-32.pt"
+  },
+  "SAMOR_ENCODER_CACHE": "set"
+ },
+ "environment": {
+  "python": "3.10.22",
+  "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39",
+  "torch": "2.4.1+cu121",
+  "torch_cuda": "12.1",
+  "numpy": "1.24.4",
+  "gpu": "NVIDIA L40S",
+  "samor": "0.1.0.dev20261208+r40"
+ },
+ "npz": "qual_dance_human_to_humanoid.npz",
+ "npz_sha256": "c10ef61033033e20b8f4f997a87889489c991788dd02b73e7e59e1ea1100734a",
+ "created_utc": "2026-12-08T23:06:52Z",
+ "source": "qual_dance_human_to_humanoid_source.json",
+ "target": "qual_dance_human_to_humanoid_target.json",
+ "prepared": false,
+ "scale": null
+}

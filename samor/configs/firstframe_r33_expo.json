@@ -1,0 +1,112 @@
+{
+ "family": "firstframe",
+ "variant": "r33_expo",
+ "status": "available",
+ "label": "First-frame generator: frozen ep83 S1 + MaskT \"EXPO\" + updated first-frame ResT. Condition: absolute joint positions of the motion's first frame. Output is root-free, 16-64 frames at 30 fps. Trained on 64-frame windows of the UniML3D three-source train split (Objaverse-XL / Mixamo / Truebones) with extra exposure to verified single-gait quadruped clips. Not an original-paper model: its data, S2 architecture and training recipe differ from the paper.",
+ "weights": {
+  "tokenizer": "ff_s1_ep83",
+  "resT": "ff_updated_resT_s42",
+  "maskT_options": {
+   "s42": "ff_r33_expo_maskT_s42",
+   "s43": "ff_r33_expo_maskT_s43"
+  },
+  "maskT_default": "s42",
+  "maskT_default_note": "both training seeds released; s42 is the API default by convention"
+ },
+ "slots": {
+  "body": 8,
+  "root": 0
+ },
+ "root_generation": false,
+ "anchor": {
+  "type": "first_frame",
+  "tpose_from_frame0": true,
+  "description": "The window's own frame-0 absolute joint positions (root frozen at the clip's frame-0 root, clip floor at z = 0).",
+  "coordinates": "Z-up, floor z = 0, scale 1.0 of the UniML3D three-source data converted to the original first-frame convention"
+ },
+ "skeleton": {
+  "max_joints": 72,
+  "edge_scheme": "chain8",
+  "edge_scheme_note": "v2 cache and training use 8-type kinematic-chain edges, matching ep83 training (research amendment on graph edges)."
+ },
+ "names": {
+  "model": "ViT-B/32",
+  "library": "openai clip",
+  "clean": "samor.data.names.clean_joint_name",
+  "empty_fallback": "joint",
+  "l2_normalize": true,
+  "name_known": "canonicalize_joint_name(raw) != [UNK]",
+  "device": "cpu",
+  "truncate": true,
+  "note": "UniML3D preprocessing recipe. When a processed rig file (proc npz) is supplied its precomputed name_embs/name_known are used unchanged (they additionally fall back to the dataset-provided clean name for unknown raw names)."
+ },
+ "text": {
+  "model": "ViT-L-14",
+  "pretrained": "laion2b_s32b_b82k",
+  "library": "open_clip",
+  "feature": "pooled encode_text",
+  "l2_normalize": true,
+  "device": "cpu",
+  "batch": 64,
+  "note": "Current convention: L2-normalised pooled feature computed on CPU (the recipe that produced the training caption embeddings)."
+ },
+ "fps": 30,
+ "frames": {
+  "default": 64,
+  "min": 16,
+  "max": 64,
+  "trained_window": 64,
+  "note": "16-64 frames: ceil(n/4) tokens are generated and decoded natively by the frozen ep83 S1, which was trained on 64-frame windows. Other lengths are rejected."
+ },
+ "sampler": {
+  "kind": "fullmask",
+  "mode": "auto",
+  "mode_note": "auto = 'single' (one full-MASK window over all N=ceil(frames/4) tokens) when N <= 16, else 'continue' (16-token windows, hop 8, earlier tokens kept)",
+  "num_steps": 10,
+  "schedule": "linear",
+  "order": "confidence",
+  "topk": 0.9,
+  "topk_note": "keeps the top ceil((1-0.9)*512) = 52 logits",
+  "temperature": 1.0,
+  "cfg_scale": 3.0,
+  "null_condition": "text feature zeroed, skeleton kept",
+  "rng": "torch.Generator(device).manual_seed(seed)",
+  "continue_hop": 8,
+  "residual": {
+   "chunk_tokens": 16,
+   "topk_keep": "ceil(0.1*512) = 52",
+   "temperature": 1.0,
+   "cfg_scale": 1.0,
+   "seed": 0,
+   "note": "ResT levels 1..5 per 16-token chunk with its own generator seeded 0 (independent of the generation seed)"
+  }
+ },
+ "decode": {
+  "kind": "single_window",
+  "output": "S1 positions (T, J, 3) in the first-frame convention; no root trajectory is generated"
+ },
+ "cache": {
+  "format": "samor_firstframe_window_cache_v2",
+  "window": 64,
+  "fps": 30,
+  "tokens_per_window": 16,
+  "parts": 8,
+  "levels": 6,
+  "codebook": 512,
+  "root_slot": false,
+  "tokenizer_sha256": "48affca145215dcd9e4704b35b3d2a20e7f97ce4f18eec3c5c961f0cd42e17d1",
+  "anchor": "window frame-0 absolute positions",
+  "anchor_fingerprint": "sha1(float32 (72,3) padded anchor bytes)[:16]",
+  "cache_key": "adf21d551f778c50",
+  "velocity": "chunk-local forward difference, v[-1] = v[-2]",
+  "sources": "UniML3D three-source (Objaverse / Mixamo / Truebones) train split; MANN and cycle views excluded; test never read",
+  "edges": "8-type kinematic-chain",
+  "group_cache_key": "1258c27432fbf6a5",
+  "group": "r33_gait_phase_v1 (train split, start-0 windows, 6 of 32 per step)"
+ },
+ "name": "firstframe_r33_expo",
+ "format": "samor_generator_config_v1",
+ "data_membership": "R32 v2 window cache (UniML3D train split) + gait group (train split clips); val split used for validation; test split never read",
+ "tier": "main",
+ "title": "First-frame generator"
+}

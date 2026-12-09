@@ -1,0 +1,47 @@
+{
+ "_note": "Recipe of the released updated first-frame resT v2 (seed 42; MaskT seed 43 = same with seed 43). Values copied from the research config r32/configs/ffb_resT_s42.json. Replace every <...> placeholder.",
+ "tokenizer": "ff_s1_ep83",
+ "cache_dir": "<FIRSTFRAME_CACHE_DIR>",
+ "clip_meta": "<UNIML3D_VIEW>/clip_meta.json",
+ "val_sids_file": "<UNIML3D_VIEW>/splits/val_tune_v3.txt",
+ "arch_config": null,
+ "log_dir": "<OUTPUT_DIR>",
+ "source_weights": {
+  "objaverse": 0.594,
+  "mixamo": 0.223,
+  "truebones": 0.183
+ },
+ "type_alpha": 0.5,
+ "text_variant_p": [
+  0.4,
+  0.35,
+  0.25
+ ],
+ "batch_size": 32,
+ "lr": 0.0002,
+ "weight_decay": 0.0001,
+ "lr_floor": 0.05,
+ "label_smoothing": 0.1,
+ "cond_drop_prob": 0.1,
+ "name_dropout": 0.3,
+ "jitter_p": 0.5,
+ "jitter_sigma": 0.01,
+ "ema": 0.9999,
+ "val_every": 1000,
+ "val_seed": 1234,
+ "kind": "resT",
+ "seed": 42,
+ "max_steps": 8000,
+ "warmup": 1000,
+ "grad_clip": 0.0,
+ "force_mask_prob": 0.0,
+ "prefix_prob": 0.0,
+ "prefix_kmax": 1,
+ "ckpt_steps": [
+  4000,
+  8000
+ ],
+ "arch_override": {
+  "r19_tied_head": true
+ }
+}

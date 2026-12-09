@@ -1,0 +1,47 @@
+{
+ "_note": "Recipe of the released rest ResT B1 (selection = best.pth by validation CE; the released file is the step-8000 best). Values copied from the embedded train_config. Replace every <...> placeholder.",
+ "tokenizer": "rest_s1",
+ "motions_dir": "<UNIML3D_VIEW>/R_bindrest/motions",
+ "proc_dir": "<UNIML3D_VIEW>/R_bindrest/proc",
+ "cache_dir": "<REST_TOKEN_CACHE_DIR>",
+ "clip_meta": "<UNIML3D_VIEW>/clip_meta.json",
+ "text_variants": "<REST_TOKEN_CACHE_DIR>/text_variants.npz",
+ "val_sids_file": "<UNIML3D_VIEW>/splits/val_tune_v3.txt",
+ "arch_config": null,
+ "log_dir": "<OUTPUT_DIR>",
+ "snap_dir": "<OUTPUT_DIR>/snaps",
+ "kind": "resT",
+ "seed": 42,
+ "batch_size": 32,
+ "lr": 0.0002,
+ "weight_decay": 0.0001,
+ "warmup": 1000,
+ "max_steps": 50000,
+ "min_steps": 5000,
+ "patience": 10,
+ "val_every": 1000,
+ "val_seed": 1234,
+ "val_batch": 64,
+ "cond_drop_prob": 0.1,
+ "name_dropout": 0.3,
+ "label_smoothing": 0.1,
+ "force_mask_prob": 0.1,
+ "prefix_prob": 0.0,
+ "prefix_kmax": 15,
+ "grad_clip": 0,
+ "window_weighting": "unimate_mixture",
+ "source_weights": {
+  "objaverse": 0.594,
+  "mixamo": 0.223,
+  "truebones": 0.183
+ },
+ "type_alpha": 0.5,
+ "text_variant_p": [
+  0.4,
+  0.35,
+  0.25
+ ],
+ "arch_override": {
+  "r19_tied_head": true
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "_note": "EXPO recipe (R33, adopted for the first-frame quadruped gait failure): continue the updated v2 MaskT (init_from online + EMA, ema_step_offset 10000) on the R32 v2 window cache; every step 6 of the 32 samples come from the verified single-gait quadruped group cache (start-0 windows only, clip-uniform then window-uniform), the rest from the unchanged mixture. Values copied from research config r33_CTRL_maskT_s42 (seed 43 = same with seed 43 and the s43 init). Replace every <...> placeholder.",
+ "tokenizer": "ff_s1_ep83",
+ "cache_dir": "<R32 v2 FIRST-FRAME CACHE DIR (encode-firstframe --pool split)>",
+ "clip_meta": "<UNIML3D_VIEW>/clip_meta.json",
+ "arch_config": null,
+ "log_dir": "<OUTPUT_DIR>",
+ "source_weights": {
+  "objaverse": 0.594,
+  "mixamo": 0.223,
+  "truebones": 0.183
+ },
+ "type_alpha": 0.5,
+ "text_variant_p": [
+  0.4,
+  0.35,
+  0.25
+ ],
+ "batch_size": 32,
+ "lr": 0.0001,
+ "weight_decay": 0.0001,
+ "lr_floor": 0.05,
+ "label_smoothing": 0.1,
+ "cond_drop_prob": 0.1,
+ "name_dropout": 0.3,
+ "jitter_p": 0.5,
+ "jitter_sigma": 0.01,
+ "ema": 0.9999,
+ "val_every": 1000,
+ "val_seed": 1234,
+ "val_sids_file": "<UNIML3D_VIEW>/splits/val_tune_v3.txt",
+ "kind": "maskT",
+ "seed": 42,
+ "max_steps": 6000,
+ "warmup": 300,
+ "grad_clip": 0.5,
+ "force_mask_prob": 0.1,
+ "prefix_prob": 0.5,
+ "prefix_kmax": 15,
+ "ckpt_steps": [
+  3000,
+  6000
+ ],
+ "arch_override": {
+  "r19_tok_scale": "sqrt"
+ },
+ "init_from": "<updated v2 MaskT s42 step10000 ONLINE snapshot>",
+ "init_ema_from": "<updated v2 MaskT s42 step10000 EMA snapshot>",
+ "ema_step_offset": 10000,
+ "group": {
+  "cache_dir": "<GROUP CACHE DIR (encode-firstframe --group-list <gait-group clip-id list> --group-splits train)>",
+  "per_batch": 6,
+  "start0_only": true
+ }
+}

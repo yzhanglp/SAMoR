@@ -1,0 +1,649 @@
+{
+  "format": "samor_release_manifest_v3",
+  "created_utc": "2026-12-09T00:43:12.038131+00:00",
+  "status": "SAMoR code, models and caption metadata release.",
+  "package": {
+    "name": "samor",
+    "version": "0.1.0rc1"
+  },
+  "repositories": {
+    "code": "https://github.com/yzhanglp/SAMoR",
+    "weights": "https://huggingface.co/yzhanglp/SAMoR",
+    "dataset": "https://huggingface.co/datasets/yzhanglp/SAMoR-Caption"
+  },
+  "licenses": {
+    "code": "MIT",
+    "weights": "CC-BY-NC-4.0",
+    "captions": "CC-BY-4.0"
+  },
+  "payload": [
+    {
+      "path": ".gitignore",
+      "sha256": "46b09832f62b29607e367ad05902f09865bdb972311a0aa5ed5a9c951fed4362",
+      "bytes": 113
+    },
+    {
+      "path": "DATASET.md",
+      "sha256": "390e6a8e7f2a10224a7a3ca084596d9a1c38e1f1c3c39e5ebfeadd46393fd091",
+      "bytes": 4188
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "0c91f164971c5e5b02351e558747b8278e1f6e5c6fbecfd260eb4fe8f59263a1",
+      "bytes": 1070
+    },
+    {
+      "path": "README.md",
+      "sha256": "758aec3f66fef8a2159ceb2409d19f346131b45bbb5553464ba7ae3912a26042",
+      "bytes": 5937
+    },
+    {
+      "path": "REFERENCE.md",
+      "sha256": "3d66c0a4718f29e851eb79205f3c836309847b0d77b632751e45dc396983cb8d",
+      "bytes": 22423
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "07fe76942b0a050a7ac9364fe803dfab3d22f21262e3dcd0d61c4e4ccbfe5a30",
+      "bytes": 3997
+    },
+    {
+      "path": "WEIGHTS_MANIFEST.json",
+      "sha256": "e1e72b359398952609e734fad476bac16b9aa47f8da6c70ad4c4712bb94e24ad",
+      "bytes": 9331
+    },
+    {
+      "path": "dataset/CHECKSUMS.json",
+      "sha256": "5411c2554476c05f51571df3459411d6e25a3e1bae5129309db475f675659683",
+      "bytes": 224
+    },
+    {
+      "path": "docs/DATA_PREPARATION.md",
+      "sha256": "a9016a2a85b4713ce923b1479cf31f430bc57a870c52c4848ec9e98baaa295cb",
+      "bytes": 3757
+    },
+    {
+      "path": "docs/INSTALL_VALIDATION.md",
+      "sha256": "1006e41a2ec4341c1429001ff206cec764c0a7ce28d0e834ed820844081acc09",
+      "bytes": 3004
+    },
+    {
+      "path": "docs/USAGE.md",
+      "sha256": "923ed4832a496e4a411a069330d428dbed705b47fd851512561bf19fe83c2a22",
+      "bytes": 10527
+    },
+    {
+      "path": "docs/gallery/DETAILS.md",
+      "sha256": "a824f1194fe4e3d799ccd4024cd5010ef373a4cb0fa9aadba347d20570f03742",
+      "bytes": 7210
+    },
+    {
+      "path": "docs/gallery/EXAMPLES.json",
+      "sha256": "055a98f090392bbb68e68ca206967b92d42e138d65e4f7b6158f4e7b7e8f8ebb",
+      "bytes": 23661
+    },
+    {
+      "path": "docs/gallery/README.md",
+      "sha256": "46c04c996b88730aeed05ff9f21c4205b1c645afefc1d3195a8122471e0c3822",
+      "bytes": 1440
+    },
+    {
+      "path": "docs/gallery/RENDERING.json",
+      "sha256": "152df055c141cbf9fa728dc5205d091e4fcdf74e17b46216f4bc013d33450f19",
+      "bytes": 6254
+    },
+    {
+      "path": "docs/gallery/media/ff_dog2_walk_s0.gif",
+      "sha256": "8338a26beaf3e0139b21a936c004aefc99b5b9d6bb296cfc6d1ca40987bc54d0",
+      "bytes": 918510
+    },
+    {
+      "path": "docs/gallery/media/ff_dog2_walk_s0.json",
+      "sha256": "a1280ae39f93dd8e7c6ba397c3ed63775d54acbdc414cf4fd4693da47e1b811e",
+      "bytes": 3372
+    },
+    {
+      "path": "docs/gallery/media/ff_dog2_walk_s0.mp4",
+      "sha256": "19b5680961624e4d67cc4107e13dd9dc4192ac457e0a1af6f4f3dc609ff61a20",
+      "bytes": 529708
+    },
+    {
+      "path": "docs/gallery/media/ff_dog2_walk_s0.png",
+      "sha256": "8b98d3204deb73ccf9dbe1822f9b595efbcf3ed84ab425fd3eaed770d7a1499a",
+      "bytes": 322622
+    },
+    {
+      "path": "docs/gallery/media/ff_dog2_walk_s0_full.mp4",
+      "sha256": "5d9f8a96660bb5ffd9ab3019923579a6e76950836a8f333cc6cb13177b2561f0",
+      "bytes": 684216
+    },
+    {
+      "path": "docs/gallery/media/qual_dance_human_to_humanoid.gif",
+      "sha256": "9655073e289ed83ced7bd0a865439bfb5659ae28697b6ce82b6e35ab40d32375",
+      "bytes": 814560
+    },
+    {
+      "path": "docs/gallery/media/qual_dance_human_to_humanoid.json",
+      "sha256": "f34c3cd5cd66d0c8ea0de974ec865f15515def5996646395a9282f2d43cce062",
+      "bytes": 2504
+    },
+    {
+      "path": "docs/gallery/media/qual_dance_human_to_humanoid.mp4",
+      "sha256": "df430130ab6a22efbfc8fd52c3a896bb79616d22ca2cb4c20115b6c6f3e709d1",
+      "bytes": 400264
+    },
+    {
+      "path": "docs/gallery/media/qual_dance_human_to_humanoid.png",
+      "sha256": "90d31219e67240b0f4734a84af27c2db92d3cc8eb8b13625d7f97da1bbde1d1f",
+      "bytes": 282035
+    },
+    {
+      "path": "docs/gallery/media/qual_dance_human_to_humanoid_paper_figure.png",
+      "sha256": "49eb5f1c032460176c1514c4d3ea55991dc21959b78d8302fc81bd5b04e3d574",
+      "bytes": 261856
+    },
+    {
+      "path": "docs/gallery/media/qual_run_human_to_chicken.gif",
+      "sha256": "b89e70fdffc0094b9ac4e1c7a900713336e846fe030b32022c15cc7c9eccccd8",
+      "bytes": 1159226
+    },
+    {
+      "path": "docs/gallery/media/qual_run_human_to_chicken.json",
+      "sha256": "47a66c606d57de76f7a2b601b08a31d98684b1d432e2deb0b00c85e36cd81f20",
+      "bytes": 2495
+    },
+    {
+      "path": "docs/gallery/media/qual_run_human_to_chicken.mp4",
+      "sha256": "739742b89a081078e8df0ef02eb6933b5150490131584e8601174bb9295152ef",
+      "bytes": 564403
+    },
+    {
+      "path": "docs/gallery/media/qual_run_human_to_chicken.png",
+      "sha256": "b50da60545b0595b9fabda98ce97994efd9fbf2f63e25f6441ff3a06bbe38080",
+      "bytes": 287407
+    },
+    {
+      "path": "docs/gallery/media/qual_run_human_to_chicken_paper_figure.png",
+      "sha256": "0bd595b89f56cd7d18c834051d8f9ff887702c2086422147fabbe905874b5e55",
+      "bytes": 319439
+    },
+    {
+      "path": "docs/gallery/media/qual_tailwhip_crocodile_to_lion.gif",
+      "sha256": "755a4594833ce7eaeb4b83080f2bf570511f9c6df4de7bb95ea062515cbe7207",
+      "bytes": 714174
+    },
+    {
+      "path": "docs/gallery/media/qual_tailwhip_crocodile_to_lion.json",
+      "sha256": "2c99bd57e0632e73f2f48141affe3f26dab3621166bc0471ec9c4ca92ab7a5e1",
+      "bytes": 2513
+    },
+    {
+      "path": "docs/gallery/media/qual_tailwhip_crocodile_to_lion.mp4",
+      "sha256": "4e3c8e3d16e54ba8bbf4b2fc886fbabdfa6a1c87e97bf77fce4e0b7849d4d13e",
+      "bytes": 417264
+    },
+    {
+      "path": "docs/gallery/media/qual_tailwhip_crocodile_to_lion.png",
+      "sha256": "18ac249de0edc96fc04b8067b020a307a91c4a2fb6111012900ed5e06fc618f2",
+      "bytes": 278727
+    },
+    {
+      "path": "docs/gallery/media/qual_tailwhip_crocodile_to_lion_paper_figure.png",
+      "sha256": "924fd39d1bfc0acd8f06838030d6e9e9304ee549294d8efb61261d3eb6b2f61f",
+      "bytes": 274588
+    },
+    {
+      "path": "docs/gallery/media/qual_wingflap_eagle_to_human.gif",
+      "sha256": "5f705ff47784a3e19dce6e4a07fe6b4d4371c13a67b5150faeb639b64741688a",
+      "bytes": 889244
+    },
+    {
+      "path": "docs/gallery/media/qual_wingflap_eagle_to_human.json",
+      "sha256": "e207a401baaaa15350ae87d9ded1e93f88ac89fc419f860ebdd7a01bd09c3eaa",
+      "bytes": 2504
+    },
+    {
+      "path": "docs/gallery/media/qual_wingflap_eagle_to_human.mp4",
+      "sha256": "96f66db15919bb912f61ba27b8a31804fb2a3388fafe6c965db61b9ef489fe9e",
+      "bytes": 490420
+    },
+    {
+      "path": "docs/gallery/media/qual_wingflap_eagle_to_human.png",
+      "sha256": "4fb58a01917c0bea8508d8f653e2ff0d9126d1b3ad89157a67f23439c185533e",
+      "bytes": 287047
+    },
+    {
+      "path": "docs/gallery/media/qual_wingflap_eagle_to_human_paper_figure.png",
+      "sha256": "9d48ab33b979ffab41bbea20a2a84af0669dff1cf65c7910d4256ec127ad5478",
+      "bytes": 311024
+    },
+    {
+      "path": "docs/gallery/media/rest_horse_walk.gif",
+      "sha256": "eaac3cdae65a0ffd8d160ddea376c85aec44bc3eaa1bae217a5809528d41837f",
+      "bytes": 835448
+    },
+    {
+      "path": "docs/gallery/media/rest_horse_walk.json",
+      "sha256": "22c5591732f852c704ed9a32839b2a2e65ebe4bd84c75eda86350eb9c9df2933",
+      "bytes": 3817
+    },
+    {
+      "path": "docs/gallery/media/rest_horse_walk.mp4",
+      "sha256": "1828b64248bffedf28379b13d78ee631474e3e71e9622d3190bc7bd26dd643f2",
+      "bytes": 511306
+    },
+    {
+      "path": "docs/gallery/media/rest_horse_walk.png",
+      "sha256": "4905864d884c9c0f57c8de969dea9a086def0c2c642551fae6f8b7bb9cf3bec8",
+      "bytes": 295424
+    },
+    {
+      "path": "docs/gallery/media/rest_ybot_arm.gif",
+      "sha256": "06518146f6d149911bdda377223dd6f05c3d46095d40de68315bbca6f322b754",
+      "bytes": 733875
+    },
+    {
+      "path": "docs/gallery/media/rest_ybot_arm.json",
+      "sha256": "6f9e7de566ef68e41b89e2a485997dae578bae28e0a83472c1ba96028acd4edc",
+      "bytes": 3202
+    },
+    {
+      "path": "docs/gallery/media/rest_ybot_arm.mp4",
+      "sha256": "a02ad6b5fe01743998f1c14d0ad1312434b151f4a9483056722ce3ded7b80357",
+      "bytes": 386595
+    },
+    {
+      "path": "docs/gallery/media/rest_ybot_arm.png",
+      "sha256": "a3d5ce2adf4564136ccf1b9afd5a75dd4a823597874153ef0d0efcbb5dc88586",
+      "bytes": 291943
+    },
+    {
+      "path": "docs/gallery/media/rest_ybot_walk.gif",
+      "sha256": "aecc50599efd35a433db8e05cc6b0d8ef019a62d709bbaa13ad5b6dd91dd3317",
+      "bytes": 749723
+    },
+    {
+      "path": "docs/gallery/media/rest_ybot_walk.json",
+      "sha256": "119392ce92d1e162f51bc5b2d315ca9e10b7eb5e0bbce7f7827871d4b05bc90e",
+      "bytes": 3177
+    },
+    {
+      "path": "docs/gallery/media/rest_ybot_walk.mp4",
+      "sha256": "d7a6b6f0228d9f36e27992783fa33699d01fbc7a126795d6714809e3a325cdea",
+      "bytes": 379368
+    },
+    {
+      "path": "docs/gallery/media/rest_ybot_walk.png",
+      "sha256": "784eb9381d33ecf400ffbba34b8b78fdc17de05de06fdcde23c654dc83600c3d",
+      "bytes": 290914
+    },
+    {
+      "path": "docs/gallery/media/rest_ybot_walk_full.mp4",
+      "sha256": "d7974f0611eeadaf13db363b47a1250a602cba868d9e69e5ca84ad9986a10669",
+      "bytes": 451094
+    },
+    {
+      "path": "docs/install-results/firstframe.json",
+      "sha256": "bef234d96bed93c24d3dca67b9568e22bc45d094f39923515e68f449e00879a1",
+      "bytes": 2498
+    },
+    {
+      "path": "docs/install-results/firstframe.mp4",
+      "sha256": "10e7bc9c7b39739b5b59eb4e6dfd85a54b24a6cf514d99b78b790ca79487b5b5",
+      "bytes": 205388
+    },
+    {
+      "path": "docs/install-results/firstframe.npz",
+      "sha256": "a1a91e779ce02aaf3698a600c472921463da750486f9fd51e89199153781dd92",
+      "bytes": 17559
+    },
+    {
+      "path": "docs/install-results/rest.json",
+      "sha256": "2e695a6f01ce213abc8cc4f7ce7245997bc4035f578263d92a12c9b24b84c2a9",
+      "bytes": 2593
+    },
+    {
+      "path": "docs/install-results/rest.mp4",
+      "sha256": "55228a966f4bdee03df225ba1cbac6a0c937e47cd6517388642ccebc683431bf",
+      "bytes": 196001
+    },
+    {
+      "path": "docs/install-results/rest.npz",
+      "sha256": "d4bda6bdaee025ea2fb4832f17e6d6f200690bcf68c88cc31efb3b84e8ce7a80",
+      "bytes": 31504
+    },
+    {
+      "path": "docs/install-results/transfer.json",
+      "sha256": "a145755fede1ef3178abf2170e823eedc25030869b700b071a85e6711807279d",
+      "bytes": 2445
+    },
+    {
+      "path": "docs/install-results/transfer.mp4",
+      "sha256": "0bd06b6dac085265410a8b6a460812b1c5effee0a1731d40277114d3d74cca67",
+      "bytes": 137571
+    },
+    {
+      "path": "docs/install-results/transfer.npz",
+      "sha256": "f754f9e895e4015b2dbd58e1b29b4f9efa019fca24846ef1276fc834a6905574",
+      "bytes": 18339
+    },
+    {
+      "path": "docs/media/dataset-badge.svg",
+      "sha256": "bfe0b2ea3ec55ba36f7954abd0dbff4cd770aa6f862789effeb8c30efd66befa",
+      "bytes": 622
+    },
+    {
+      "path": "docs/media/teaser.gif",
+      "sha256": "26882b61510aee869daa966e8061421eae178ae83891306b4085f2f24896d70b",
+      "bytes": 2228495
+    },
+    {
+      "path": "docs/media/toy_firstframe_walk.gif",
+      "sha256": "7b5d54d7133f467a1b826b406633b700b82250e3f19dfc786f7aa017d73d88ff",
+      "bytes": 869969
+    },
+    {
+      "path": "docs/media/toy_rest_walk.gif",
+      "sha256": "462ac46881fd3ac744d512fc9228490d977ea6684ae2685061690a3339252ca8",
+      "bytes": 705610
+    },
+    {
+      "path": "docs/media/toy_transfer.gif",
+      "sha256": "1577464a80b094ae4a52d323498a6d8fc649c496dc0a7bc970da97a93b8981fc",
+      "bytes": 511195
+    },
+    {
+      "path": "docs/media/weights-badge.svg",
+      "sha256": "02cb01fc5abac253a4254225936a2c80b188f536e45bbe0ace14a437e905bd63",
+      "bytes": 565
+    },
+    {
+      "path": "examples/generate_firstframe.py",
+      "sha256": "86812bc9f746aa5099b919fceaeebc6afecf92359a2b3f5d4e790547243e6149",
+      "bytes": 2680
+    },
+    {
+      "path": "examples/generate_rest.py",
+      "sha256": "264fc6fcc76b1c1ebb60c30774aeba46adde746dd8bf2750b30f630c80cf6173",
+      "bytes": 2558
+    },
+    {
+      "path": "examples/load_captions.py",
+      "sha256": "21ca72ce8c4b4781d6354305495519affdaeac8db38a510e67e576a1ec8c34a7",
+      "bytes": 1484
+    },
+    {
+      "path": "examples/toy_rig.py",
+      "sha256": "96f909ea5b4abcfd1f6026cce733ac170e5fd25ffa7047c1e56fc008758f6411",
+      "bytes": 3934
+    },
+    {
+      "path": "examples/transfer_toy.py",
+      "sha256": "2a73811efcb6ca726e2bc046e7f056a8e0c7e69519ec59717638f6648ca0c62a",
+      "bytes": 5027
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "482fe9a0de3b8fe0f700b275fedaeed7242711b9db1e8138462b2642409bbc6e",
+      "bytes": 1367
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "063cd4723172dc9d68ee4f348cd2cbdfefd0effcc8f144f4ee0472fb5af2c8bd",
+      "bytes": 768
+    },
+    {
+      "path": "samor/__init__.py",
+      "sha256": "c9d9f8e9a39ed314ff0c5d3e98e7a354f30104ed0c657ad2b48ebacee3674371",
+      "bytes": 881
+    },
+    {
+      "path": "samor/__main__.py",
+      "sha256": "13a1a5b340cdcfc1902b62be90e508c7c71886000d5bf087e7854aadf09fb35e",
+      "bytes": 52
+    },
+    {
+      "path": "samor/cache.py",
+      "sha256": "9c1003ff8519587c3bc77104c4d875af0217ec1a9c1355145c498242b163e439",
+      "bytes": 4801
+    },
+    {
+      "path": "samor/cli.py",
+      "sha256": "d6d4d0bb7392f9228ee4fedbf81d7e4463555679a3eabec715fd5d9648dad577",
+      "bytes": 18787
+    },
+    {
+      "path": "samor/config.py",
+      "sha256": "d85f2e24897b4d9dd21a4baee43ca7963151ccfa22c8f5916bab5f839c0580f3",
+      "bytes": 2437
+    },
+    {
+      "path": "samor/configs/firstframe_r33_expo.json",
+      "sha256": "9746c4dd237908e386cbe0a5c5dfbacb18cb2c7d0996a716ae74ab30da12ec14",
+      "bytes": 4550
+    },
+    {
+      "path": "samor/configs/rest_new.json",
+      "sha256": "215efcecf4d00eb990c16741c99d17b398f72b51c2fef3045100f0bf042df671",
+      "bytes": 4107
+    },
+    {
+      "path": "samor/configs/train/firstframe_maskT.json",
+      "sha256": "4f13a704968ca8b578e72a061c777295812ea940b6c99fe1708a2f7f74990aa2",
+      "bytes": 1191
+    },
+    {
+      "path": "samor/configs/train/firstframe_maskT_expo.json",
+      "sha256": "c6f85d038ef8c35eb1189cc0fb944e2bed056f7e75536d23a6eeafc59c17a2e6",
+      "bytes": 1744
+    },
+    {
+      "path": "samor/configs/train/firstframe_resT.json",
+      "sha256": "417920c3a07c5151458a0c30b5aa364dd10c3edf68d2305efeae24d4023bb144",
+      "bytes": 1073
+    },
+    {
+      "path": "samor/configs/train/rest_maskT_NEW.json",
+      "sha256": "635d9b8f67bd2fa106fe1edaf63197d6196332168bb133454e7adbe082fa2ba8",
+      "bytes": 1699
+    },
+    {
+      "path": "samor/configs/train/rest_resT_B1.json",
+      "sha256": "65cd5e532285eafc7e0de9b5ac8e35e7e9db85b4883ab36c86893a00c2f15ca1",
+      "bytes": 1247
+    },
+    {
+      "path": "samor/configs/train/s2_arch_A.json",
+      "sha256": "4fad5e7b3a6765f85a96fcd334959196e4d7037b4911bb55a5a9e57caa7194c1",
+      "bytes": 3148
+    },
+    {
+      "path": "samor/configs/weights.json",
+      "sha256": "0740d6fe4bf5afa18bd05b859c8b67df296510eade5f097aa7a97220ad0c18b6",
+      "bytes": 8694
+    },
+    {
+      "path": "samor/data/__init__.py",
+      "sha256": "17d813f3d4eb80050cb6a96ae3fef0ecbb65a12491deaf93a80d8db30c518af1",
+      "bytes": 105
+    },
+    {
+      "path": "samor/data/graph.py",
+      "sha256": "db883339348dc4bda8eef511ca6ce91aabf9d5ba8d333572e3646fa278f60844",
+      "bytes": 6239
+    },
+    {
+      "path": "samor/data/io.py",
+      "sha256": "9ab31e4869c81d6f673e27ceabfc79057d3e9d444347d7f623230a642ae50721",
+      "bytes": 3725
+    },
+    {
+      "path": "samor/data/names.py",
+      "sha256": "b1dc9f16e90b7fff3939456d00e6c948b9db742d5e45ba26884ed7071037a432",
+      "bytes": 20589
+    },
+    {
+      "path": "samor/data/prepare.py",
+      "sha256": "ef743a75de2787ea38ac0272562a508b6e29b8993f5592dfc412738e397858e6",
+      "bytes": 7225
+    },
+    {
+      "path": "samor/data/rig.py",
+      "sha256": "f5581636ce952f9f0d9aeb5cc1580a48af2f614e518c41fccd04b5e9b516fb4a",
+      "bytes": 6001
+    },
+    {
+      "path": "samor/errors.py",
+      "sha256": "03706d1e7bbbf54bc1b69c63caa767acad426c01b20654d6fa26b5c1781fdf31",
+      "bytes": 1430
+    },
+    {
+      "path": "samor/loader.py",
+      "sha256": "96f6fb9ffca6c038bbc05da9a12ff76ad5e8fc08b9e44083bcc1684ab1fb7ff3",
+      "bytes": 14518
+    },
+    {
+      "path": "samor/longseq_v1.py",
+      "sha256": "d22b6fada11b703aaecfac7cb47f2aa98231dc7ea45bedca1587fdab65ba7260",
+      "bytes": 12962
+    },
+    {
+      "path": "samor/models/__init__.py",
+      "sha256": "d2c8e7c90a2d84fee7d075b2b1182d05528e11327521a8fd6a51592e35a83fab",
+      "bytes": 221
+    },
+    {
+      "path": "samor/models/maskt.py",
+      "sha256": "3f9b7fe5bbb27335b78ee8ee452817a6d400a8be43476a234daa3ac10b2b586d",
+      "bytes": 26958
+    },
+    {
+      "path": "samor/models/rest.py",
+      "sha256": "0a739a5c236e912bd898df23168465fde081c7cd7a0d5e8a8a94b49c3bb5e418",
+      "bytes": 14146
+    },
+    {
+      "path": "samor/models/root_token.py",
+      "sha256": "7e8ddd7ca2116a1855fad7a12eb217f51a927d26fe47adf209e967050bebbffa",
+      "bytes": 41090
+    },
+    {
+      "path": "samor/models/stage1.py",
+      "sha256": "97010384fc1e21ff9a1afd92936e72327eb1819a0bd04a6a23e3d217405aed64",
+      "bytes": 130628
+    },
+    {
+      "path": "samor/models/stage1_base.py",
+      "sha256": "1c00a1b9890ce26bbe3c5562c7154de9cc0e198e61240553f9cd79492012ad36",
+      "bytes": 22057
+    },
+    {
+      "path": "samor/models/variants.py",
+      "sha256": "b50fd4d1f32f96201dade454ce2036b9f12afa4347f4768cc6bd81a690a7dd75",
+      "bytes": 4156
+    },
+    {
+      "path": "samor/pipeline.py",
+      "sha256": "f832767cb4acd7b50e1aab0d05f6173e24bb550a9563aaa090f648d0bcfc550b",
+      "bytes": 10950
+    },
+    {
+      "path": "samor/preview.py",
+      "sha256": "6d557c8c52f80d5eb1f2050379d47f806e28638dc358d21793e84c1362413a93",
+      "bytes": 11515
+    },
+    {
+      "path": "samor/registry.py",
+      "sha256": "bc90c4bb2c1a3c8e3d8ba90c93c797c034817459b1ced0dd431a98e3c542aa69",
+      "bytes": 4833
+    },
+    {
+      "path": "samor/results.py",
+      "sha256": "8ed4364eff22b6f89a2c3cbf9a4ce8d79f3b55d02c9c96fac1734c2865322485",
+      "bytes": 5094
+    },
+    {
+      "path": "samor/sampling/__init__.py",
+      "sha256": "07e0d8fe9fc854c5a693c3364981f5f3bb3549a2385dcfad4316e9fac29128d9",
+      "bytes": 98
+    },
+    {
+      "path": "samor/sampling/fullmask.py",
+      "sha256": "b54b2282c477e68e8ab3b59e4ac85043d5f403c40476148e258b1f9a0d8759d9",
+      "bytes": 7971
+    },
+    {
+      "path": "samor/text.py",
+      "sha256": "e8f9c87f903bef1016be9f4a1b3c33a7d9379a28a7355e54f4d99f314fa5e68d",
+      "bytes": 7608
+    },
+    {
+      "path": "samor/train/__init__.py",
+      "sha256": "6d25ee24b2a187771d4372a0a95b19552fba0aaba4a05ae7b06244d23dbfbabf",
+      "bytes": 218
+    },
+    {
+      "path": "samor/train/common.py",
+      "sha256": "3a71e9e0aa452ded9bd393dd99a1a7c6875d7362b267432437ad1b248eff60f9",
+      "bytes": 4723
+    },
+    {
+      "path": "samor/train/crop_rule.py",
+      "sha256": "8b2165af01bf1cb4e364318c5fa5c1e4538972d2111c622a52a458751ec675f7",
+      "bytes": 3432
+    },
+    {
+      "path": "samor/train/firstframe.py",
+      "sha256": "94b0428e6c3fd0f53defbc01453bd4132036d0ccb338d46790d2193d625ebae3",
+      "bytes": 32263
+    },
+    {
+      "path": "samor/train/rest.py",
+      "sha256": "b85a25fb10d415eeded4dcf62cbefc9b01c88285119bd694bce761fcfb4f03a6",
+      "bytes": 7801
+    },
+    {
+      "path": "samor/train/rest_data.py",
+      "sha256": "d6b7a986d29590f929f02458908836cf02087253ff89de497c925629ded90507",
+      "bytes": 6225
+    },
+    {
+      "path": "samor/train/rest_train.py",
+      "sha256": "ffda42ecb1c5210e521943875fae506b6976de287029740f08c2d87caf89cae5",
+      "bytes": 27147
+    },
+    {
+      "path": "samor/transfer.py",
+      "sha256": "02ada05ebcd43d8b1692794ab7314754da545fda8ccf7366e2d6c68f30f8bbc2",
+      "bytes": 16580
+    },
+    {
+      "path": "tests/test_prepare.py",
+      "sha256": "b22bc25fd3760357205a14c52b774768ed36c0ad0f8c5dbc308ff2e0658b27be",
+      "bytes": 3819
+    },
+    {
+      "path": "tools/download_weights.py",
+      "sha256": "9b4f27a3f11f6f3b6bc789c023e05cf03598a6094d003ca4dca6169cc2884265",
+      "bytes": 2449
+    },
+    {
+      "path": "tools/prepare_asset.py",
+      "sha256": "7515d67f761d780f4f37cc27b29944932d786e91d912a187a689832b5c0f692d",
+      "bytes": 6560
+    },
+    {
+      "path": "tools/register_weight.py",
+      "sha256": "6ada2ff8ed599405f253743f39eb02e504a4720e2474ad11eb43aedcfb9d13f5",
+      "bytes": 5511
+    }
+  ],
+  "checks": {
+    "credential_and_private_path_scan": "passed",
+    "python_syntax": "passed",
+    "relative_markdown_links": "passed",
+    "animated_gifs": "passed",
+    "model_and_dataset_cards": "passed",
+    "caption_schema_and_counts": "passed"
+  }
+}

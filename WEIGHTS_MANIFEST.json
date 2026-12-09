@@ -1,0 +1,241 @@
+{
+ "format": "samor_weights_manifest_v1",
+ "note": "Checkpoints are not inside this payload. Put the files of the generator(s) you need in one directory and set SAMOR_WEIGHTS_DIR; every file is checked against its SHA-256. The transfer S1 is needed only by samor.transfer / `samor transfer`. The reference-only S1 checkpoint is not used by anything and is never required.",
+ "weights": {
+  "ff_r33_expo_maskT_s42": {
+   "filename": "samor_firstframe_r33_expo_maskT_s42_step6000.pth",
+   "sha256": "90ccce06a0e6cd0c05a9f3e630c196da0d5e7b7a9753291058a4c5ec77d630b8",
+   "bytes": 197692340,
+   "family": "firstframe",
+   "role": "maskT",
+   "tier": "main",
+   "generator_tokenizer": true,
+   "label": "First-frame MaskT \"EXPO\" (current generator), training seed 42, step 6000, online weights: the v2 pilot MaskT continued 6,000 steps with 6 of 32 samples per step drawn from 187 verified single-gait quadruped clips (train split, start-0 windows). Post-paper."
+  },
+  "ff_r33_expo_maskT_s43": {
+   "filename": "samor_firstframe_r33_expo_maskT_s43_step6000.pth",
+   "sha256": "e715e136ed6555a3c7915034cd833a706bbdf625f62109ff7a325e8c9aa7d0b3",
+   "bytes": 197692340,
+   "family": "firstframe",
+   "role": "maskT",
+   "tier": "main",
+   "generator_tokenizer": true,
+   "label": "First-frame MaskT \"EXPO\" (current generator), training seed 43, step 6000, online weights; same recipe as seed 42. Post-paper."
+  },
+  "ff_s1_ep115_rvq4_transfer": {
+   "filename": "samor_firstframe_s1_ep115_rvq4_transfer.pth",
+   "sha256": "bd772c6e6ec39e1c32ab2e3982f382f77765f071c27348dc7cc6d836c5033d7a",
+   "bytes": 447160349,
+   "family": "firstframe",
+   "role": "tokenizer",
+   "tier": "transfer",
+   "generator_tokenizer": false,
+   "label": "Transfer S1 (first-frame tokenizer family, epoch 115, 4 RVQ levels): the S1 of the paper's Mixamo paired-transfer result (appendix \"SAMoR-R4\"). NOT a generator tokenizer."
+  },
+  "ff_s1_ep83": {
+   "filename": "samor_firstframe_s1_ep83.pth",
+   "sha256": "48affca145215dcd9e4704b35b3d2a20e7f97ce4f18eec3c5c961f0cd42e17d1",
+   "bytes": 451360797,
+   "family": "firstframe",
+   "role": "tokenizer",
+   "tier": "main",
+   "generator_tokenizer": true,
+   "label": "First-frame S1 tokenizer/decoder (nDrpRvqd series, epoch 83): 8 body slots, 6 RVQ levels x 512 codes, position_only, tpose_from_frame0."
+  },
+  "ff_s1_ep85_recon_table": {
+   "filename": "samor_firstframe_s1_ep85_recon_table.pth",
+   "sha256": "8ad64e54796b27b6e53801c64867b81e1216cf3568abe63d77bf3827c240110f",
+   "bytes": 451360797,
+   "family": "firstframe",
+   "role": "tokenizer",
+   "tier": "reference",
+   "generator_tokenizer": false,
+   "label": "Same nDrpRvqd series, epoch 85: the S1 used for the submitted reconstruction table. NOT the generator tokenizer (identical shapes, different codebooks)."
+  },
+  "ff_updated_resT_s42": {
+   "filename": "samor_firstframe_updated_v2_resT_s42_step8000.pth",
+   "sha256": "c94eb12cc84ff087cac15e55b0a642363abf4e0f99335f78cb100d4db48433c8",
+   "bytes": 201918772,
+   "family": "firstframe",
+   "role": "resT",
+   "tier": "main",
+   "generator_tokenizer": true,
+   "label": "Updated first-frame ResT (8 layers, tied head initialised from the ep83 codebooks), seed 42, step 8000, online weights. Used by the current first-frame generator. Post-paper."
+  },
+  "rest_maskT_NEW_s42": {
+   "filename": "samor_rest_maskT_NEW_s42_step25000.pth",
+   "sha256": "44066002b6765a687650f7a6c25488746e314fbe54624dc2f5511f5387c8d92c",
+   "bytes": 199805482,
+   "family": "rest",
+   "role": "maskT",
+   "tier": "main",
+   "generator_tokenizer": true,
+   "label": "Rest MaskT NEW, training seed 42, step 25000 (online weights). Default reference."
+  },
+  "rest_maskT_NEW_s43": {
+   "filename": "samor_rest_maskT_NEW_s43_step25000.pth",
+   "sha256": "6d71c815fef4c01c274f7b12d3a5c6fb34a381e3d95be015b475cb76d51dfe2d",
+   "bytes": 199805482,
+   "family": "rest",
+   "role": "maskT",
+   "tier": "main",
+   "generator_tokenizer": true,
+   "label": "Rest MaskT NEW, training seed 43, step 25000 (online weights)."
+  },
+  "rest_resT_B1": {
+   "filename": "samor_rest_resT_B1_step8000.pth",
+   "sha256": "f09e84a835b7bd4e5382918b2f89e58170a5d639ead51037153eae7b3f2c7c83",
+   "bytes": 208245615,
+   "family": "rest",
+   "role": "resT",
+   "tier": "main",
+   "generator_tokenizer": true,
+   "label": "Rest ResT B1 (8 layers, tied code-embedding head, step 8000)."
+  },
+  "rest_s1": {
+   "filename": "samor_rest_s1_tokenizer.pth",
+   "sha256": "a5ba7a9fcee3c1fd8ff63db01527cd6ebd90e458a3cf55493ea1b24e8890fc84",
+   "bytes": 177438265,
+   "family": "rest",
+   "role": "tokenizer",
+   "tier": "main",
+   "generator_tokenizer": true,
+   "label": "Rest/bind-pose S1 tokenizer/decoder (frozen round 11): 8 body + 1 root slot (fixed_xy_height_v1, independent root RVQ), 6 RVQ levels x 512, position_only, 30 fps."
+  }
+ },
+ "bundles": {
+  "rest_new": {
+   "title": "Rest-pose generator",
+   "alias": "rest",
+   "family": "rest",
+   "maskT_default": "s42",
+   "files": {
+    "tokenizer": {
+     "id": "rest_s1",
+     "filename": "samor_rest_s1_tokenizer.pth",
+     "sha256": "a5ba7a9fcee3c1fd8ff63db01527cd6ebd90e458a3cf55493ea1b24e8890fc84",
+     "bytes": 177438265
+    },
+    "resT": {
+     "id": "rest_resT_B1",
+     "filename": "samor_rest_resT_B1_step8000.pth",
+     "sha256": "f09e84a835b7bd4e5382918b2f89e58170a5d639ead51037153eae7b3f2c7c83",
+     "bytes": 208245615
+    },
+    "maskT[s42]": {
+     "id": "rest_maskT_NEW_s42",
+     "filename": "samor_rest_maskT_NEW_s42_step25000.pth",
+     "sha256": "44066002b6765a687650f7a6c25488746e314fbe54624dc2f5511f5387c8d92c",
+     "bytes": 199805482
+    },
+    "maskT[s43]": {
+     "id": "rest_maskT_NEW_s43",
+     "filename": "samor_rest_maskT_NEW_s43_step25000.pth",
+     "sha256": "6d71c815fef4c01c274f7b12d3a5c6fb34a381e3d95be015b475cb76d51dfe2d",
+     "bytes": 199805482
+    }
+   }
+  },
+  "firstframe_r33_expo": {
+   "title": "First-frame generator",
+   "alias": "firstframe",
+   "family": "firstframe",
+   "maskT_default": "s42",
+   "files": {
+    "tokenizer": {
+     "id": "ff_s1_ep83",
+     "filename": "samor_firstframe_s1_ep83.pth",
+     "sha256": "48affca145215dcd9e4704b35b3d2a20e7f97ce4f18eec3c5c961f0cd42e17d1",
+     "bytes": 451360797
+    },
+    "resT": {
+     "id": "ff_updated_resT_s42",
+     "filename": "samor_firstframe_updated_v2_resT_s42_step8000.pth",
+     "sha256": "c94eb12cc84ff087cac15e55b0a642363abf4e0f99335f78cb100d4db48433c8",
+     "bytes": 201918772
+    },
+    "maskT[s42]": {
+     "id": "ff_r33_expo_maskT_s42",
+     "filename": "samor_firstframe_r33_expo_maskT_s42_step6000.pth",
+     "sha256": "90ccce06a0e6cd0c05a9f3e630c196da0d5e7b7a9753291058a4c5ec77d630b8",
+     "bytes": 197692340
+    },
+    "maskT[s43]": {
+     "id": "ff_r33_expo_maskT_s43",
+     "filename": "samor_firstframe_r33_expo_maskT_s43_step6000.pth",
+     "sha256": "e715e136ed6555a3c7915034cd833a706bbdf625f62109ff7a325e8c9aa7d0b3",
+     "bytes": 197692340
+    }
+   }
+  }
+ },
+ "aliases": {
+  "rest": "rest_new",
+  "firstframe": "firstframe_r33_expo"
+ },
+ "file_sets": {
+  "generators": [
+   "samor_firstframe_r33_expo_maskT_s42_step6000.pth",
+   "samor_firstframe_r33_expo_maskT_s43_step6000.pth",
+   "samor_firstframe_s1_ep83.pth",
+   "samor_firstframe_updated_v2_resT_s42_step8000.pth",
+   "samor_rest_maskT_NEW_s42_step25000.pth",
+   "samor_rest_maskT_NEW_s43_step25000.pth",
+   "samor_rest_resT_B1_step8000.pth",
+   "samor_rest_s1_tokenizer.pth"
+  ],
+  "generators_s42": [
+   "samor_firstframe_r33_expo_maskT_s42_step6000.pth",
+   "samor_firstframe_s1_ep83.pth",
+   "samor_firstframe_updated_v2_resT_s42_step8000.pth",
+   "samor_rest_maskT_NEW_s42_step25000.pth",
+   "samor_rest_resT_B1_step8000.pth",
+   "samor_rest_s1_tokenizer.pth"
+  ],
+  "rest": [
+   "samor_rest_maskT_NEW_s42_step25000.pth",
+   "samor_rest_maskT_NEW_s43_step25000.pth",
+   "samor_rest_resT_B1_step8000.pth",
+   "samor_rest_s1_tokenizer.pth"
+  ],
+  "firstframe": [
+   "samor_firstframe_r33_expo_maskT_s42_step6000.pth",
+   "samor_firstframe_r33_expo_maskT_s43_step6000.pth",
+   "samor_firstframe_s1_ep83.pth",
+   "samor_firstframe_updated_v2_resT_s42_step8000.pth"
+  ],
+  "transfer": [
+   "samor_firstframe_s1_ep115_rvq4_transfer.pth"
+  ]
+ },
+ "file_counts": {
+  "generators": 8,
+  "generators_s42": 6,
+  "rest": 4,
+  "firstframe": 4,
+  "transfer": 1
+ },
+ "bytes": {
+  "generators": 1833959093,
+  "generators_s42": 1436461271,
+  "rest": 785294844,
+  "firstframe": 1048664249,
+  "transfer": 447160349
+ },
+ "transfer_checkpoints": {
+  "ff_s1_ep115_rvq4_transfer": {
+   "filename": "samor_firstframe_s1_ep115_rvq4_transfer.pth",
+   "sha256": "bd772c6e6ec39e1c32ab2e3982f382f77765f071c27348dc7cc6d836c5033d7a",
+   "bytes": 447160349,
+   "use": "Used only by samor.transfer / `samor transfer` (encode on the source skeleton, decode on the target skeleton). Not used by any generator config; the loader refuses it as a generator tokenizer. Needed only for transfer."
+  }
+ },
+ "reference_checkpoints": {
+  "ff_s1_ep85_recon_table": {
+   "filename": "samor_firstframe_s1_ep85_recon_table.pth",
+   "sha256": "8ad64e54796b27b6e53801c64867b81e1216cf3568abe63d77bf3827c240110f",
+   "bytes": 451360797,
+   "use": "Not used by any generator config and never required. Registered only for the provenance of the paper's reconstruction / transfer results; the loader refuses it as a generator tokenizer."
+  }
+ }
+}
